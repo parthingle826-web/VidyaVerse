@@ -1,0 +1,6116 @@
+{
+  "chunks": [
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 0.0,
+      "end": 3.68,
+      "text": " Today's video will be seen in the form and color of the font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 3.68,
+      "end": 9.44,
+      "text": " In this video, I will tell you guys that the external fonts can be used in your website."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 9.44,
+      "end": 12.56,
+      "text": " We will know how to change the font sizes."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 12.56,
+      "end": 14.72,
+      "text": " What are the concept of the font and what are these?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 14.72,
+      "end": 17.92,
+      "text": " And I will tell you all these examples with this video."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 17.92,
+      "end": 19.64,
+      "text": " Let's go to the video screen."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 19.64,
+      "end": 21.04,
+      "text": " Let's roll the intro."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 21.04,
+      "end": 33.12,
+      "text": " Today's video will be a very important video."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 33.12,
+      "end": 36.64,
+      "text": " Because in this video, I will tell you a font and color of the font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 36.64,
+      "end": 38.879999999999995,
+      "text": " And you will be able to make any website in your life."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 38.879999999999995,
+      "end": 42.879999999999995,
+      "text": " The fonts and colors definitely will be used in your life."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 42.879999999999995,
+      "end": 48.239999999999995,
+      "text": " So, what I will do here is try and take a new font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 48.24,
+      "end": 52.400000000000006,
+      "text": " In this video, I will make a folder of the video."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 52.400000000000006,
+      "end": 56.800000000000004,
+      "text": " I will click on the top right and then I will click on the top right."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 56.800000000000004,
+      "end": 58.160000000000004,
+      "text": " You can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 58.160000000000004,
+      "end": 61.28,
+      "text": " I have made a file from the index.html."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 61.28,
+      "end": 65.04,
+      "text": " I will write the internal CSS."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 65.04,
+      "end": 66.8,
+      "text": " Because I don't want to make a style sheet."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 66.8,
+      "end": 69.12,
+      "text": " So that you can write all the details on the same page."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 69.12,
+      "end": 71.44,
+      "text": " So, here I will make a div."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 71.44,
+      "end": 73.52000000000001,
+      "text": " I will write h1 in this div."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 73.52000000000001,
+      "end": 76.24000000000001,
+      "text": " I will write h1 in the font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 76.24,
+      "end": 78.8,
+      "text": " And I will put a paragraph in this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 78.8,
+      "end": 82.56,
+      "text": " This is a video on fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 82.56,
+      "end": 86.24,
+      "text": " Now I want to tell you guys that if you don't want to access the playlist,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 86.24,
+      "end": 88.64,
+      "text": " then you can click on the bookmark."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 88.64,
+      "end": 90.47999999999999,
+      "text": " You can save it by clicking here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 90.47999999999999,
+      "end": 93.52,
+      "text": " And with that, you can see the source code update."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 93.52,
+      "end": 95.6,
+      "text": " You have updated all the videos on the source code."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 95.6,
+      "end": 97.91999999999999,
+      "text": " So, I will give the source code to the time to time update."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 97.91999999999999,
+      "end": 99.52,
+      "text": " I will show it to you guys if you see it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 99.52,
+      "end": 100.24,
+      "text": " So, no surprises."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 100.24,
+      "end": 102.8,
+      "text": " Here, font and this is the video on font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 102.8,
+      "end": 106.16,
+      "text": " But the fun thing is that you can change the font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 106.24,
+      "end": 109.84,
+      "text": " Many people here don't know what font is."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 109.84,
+      "end": 111.28,
+      "text": " This is a font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 111.28,
+      "end": 112.72,
+      "text": " And this is a font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 112.72,
+      "end": 114.24,
+      "text": " And this is a font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 114.24,
+      "end": 116.72,
+      "text": " So, if you have a text appear,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 116.72,
+      "end": 118.88,
+      "text": " then it appears because of font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 118.88,
+      "end": 121.03999999999999,
+      "text": " So, if we want to change the font,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 121.03999999999999,
+      "end": 122.72,
+      "text": " then we use the font family."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 122.72,
+      "end": 125.67999999999999,
+      "text": " I can write a style tag here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 125.67999999999999,
+      "end": 128.88,
+      "text": " Let's do the font family."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 129.6,
+      "end": 133.28,
+      "text": " Now, there are many options for this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 133.36,
+      "end": 140.0,
+      "text": " I know that C.O.G.I and its development are getting me."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 140.0,
+      "end": 141.92000000000002,
+      "text": " These are the common separated values."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 141.92000000000002,
+      "end": 146.08,
+      "text": " Which you will try to use here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 146.08,
+      "end": 148.24,
+      "text": " If you don't have font up,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 148.24,
+      "end": 150.24,
+      "text": " then you will try to use this one."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 150.24,
+      "end": 151.04,
+      "text": " And so on."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 151.04,
+      "end": 154.4,
+      "text": " So, these are the main font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 154.4,
+      "end": 157.28,
+      "text": " C.O.G.I and the development of TAHOMA, Gen.E,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 157.28,
+      "end": 158.88,
+      "text": " WARDANA, Sensor."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 158.88,
+      "end": 161.12,
+      "text": " These are the main font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 161.12,
+      "end": 163.12,
+      "text": " So, you can see here,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 163.12,
+      "end": 166.08,
+      "text": " you will see this font change."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 166.08,
+      "end": 168.08,
+      "text": " If I want my H1,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 168.08,
+      "end": 170.08,
+      "text": " I will change the font family."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 170.08,
+      "end": 172.08,
+      "text": " Now, I want the time is new."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 172.08,
+      "end": 174.08,
+      "text": " I will change the font family time."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 174.08,
+      "end": 176.08,
+      "text": " And I think by default,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 176.08,
+      "end": 178.08,
+      "text": " the time is new."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 178.08,
+      "end": 180.08,
+      "text": " But let's try something else."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 180.08,
+      "end": 182.08,
+      "text": " And here,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 182.08,
+      "end": 186.08,
+      "text": " I will write the font family."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 186.08,
+      "end": 188.08,
+      "text": " So, let's do a Lucida Sans."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 188.08,
+      "end": 192.08,
+      "text": " Lucida Sans and the font family set."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 192.08,
+      "end": 194.08,
+      "text": " So, let's see here, I have changed the font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 194.08,
+      "end": 196.08,
+      "text": " This is better."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 196.08,
+      "end": 198.08,
+      "text": " So, compared to,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 198.08,
+      "end": 200.08,
+      "text": " if I say, the font was set here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 200.08,
+      "end": 202.08,
+      "text": " So, you can change the font from the font family."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 202.08,
+      "end": 204.08,
+      "text": " Now, whenever we add font family,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 204.08,
+      "end": 206.08,
+      "text": " then it is said that"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 206.08,
+      "end": 208.08,
+      "text": " whenever you are adding font family,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 208.08,
+      "end": 210.08,
+      "text": " then we will add one generic font family."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 210.08,
+      "end": 212.08,
+      "text": " So, if the user's computer is not in font,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 212.08,
+      "end": 214.08,
+      "text": " then it is not visible."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 214.08,
+      "end": 216.08,
+      "text": " So, it is suggested that"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 216.08,
+      "end": 218.08,
+      "text": " times new Roman,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 218.08,
+      "end": 220.08,
+      "text": " CCO, UY,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 220.08,
+      "end": 222.08,
+      "text": " Sans, and so on."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 222.08,
+      "end": 224.08,
+      "text": " You can also use font family."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 224.08,
+      "end": 226.08,
+      "text": " So, you can use font here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 226.08,
+      "end": 228.08,
+      "text": " Now, fonts are related"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 228.08,
+      "end": 230.08,
+      "text": " to us."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 230.08,
+      "end": 232.08,
+      "text": " I have properties."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 232.08,
+      "end": 234.08,
+      "text": " If I want to"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 234.08,
+      "end": 236.08,
+      "text": " font style,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 236.08,
+      "end": 238.08,
+      "text": " I want to add it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 238.08,
+      "end": 240.08,
+      "text": " I can add bold details to my font style."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 240.08,
+      "end": 242.08,
+      "text": " I have added font style."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 242.08,
+      "end": 244.08,
+      "text": " I can do it like this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 244.08,
+      "end": 246.08,
+      "text": " We have one in font style."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 246.08,
+      "end": 248.08,
+      "text": " There is one in font style."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 248.08,
+      "end": 250.08,
+      "text": " And one in font style."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 250.08,
+      "end": 252.08,
+      "text": " There is one in font style."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 252.08,
+      "end": 254.08,
+      "text": " We have to use font weight."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 254.08,
+      "end": 256.08000000000004,
+      "text": " If I want to use it,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 256.08000000000004,
+      "end": 260.08000000000004,
+      "text": " then I can't use it in the underline."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 260.08000000000004,
+      "end": 262.08000000000004,
+      "text": " I have to use it in the underline."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 262.08000000000004,
+      "end": 264.08000000000004,
+      "text": " I have to use it in the text decoration."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 264.08000000000004,
+      "end": 266.08000000000004,
+      "text": " So, these are the values."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 266.08000000000004,
+      "end": 268.08000000000004,
+      "text": " Now, usually,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 268.08000000000004,
+      "end": 270.08000000000004,
+      "text": " we use it in the italic."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 270.08,
+      "end": 272.08,
+      "text": " We will use font style."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 272.08,
+      "end": 274.08,
+      "text": " When we use font,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 274.08,
+      "end": 276.08,
+      "text": " we get a lot of properties related to font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 276.08,
+      "end": 278.08,
+      "text": " And I want to tell you the font weight."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 278.08,
+      "end": 280.08,
+      "text": " These are all the values."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 280.08,
+      "end": 282.08,
+      "text": " Bolder, lighter,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 282.08,
+      "end": 284.08,
+      "text": " and you can also add values."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 284.08,
+      "end": 286.08,
+      "text": " See, this is a bit thick."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 286.08,
+      "end": 288.08,
+      "text": " You can use it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 288.08,
+      "end": 290.08,
+      "text": " to bolder."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 290.08,
+      "end": 292.08,
+      "text": " You can use font style,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 292.08,
+      "end": 294.08,
+      "text": " italic, normal."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 294.08,
+      "end": 296.08,
+      "text": " And if you want to"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 296.08,
+      "end": 298.08,
+      "text": " underline,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 298.08,
+      "end": 300.08,
+      "text": " then you can use text decoration."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 300.08,
+      "end": 302.08,
+      "text": " So, text decoration is a property"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 302.08,
+      "end": 304.08,
+      "text": " that you can use in the underline."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 304.08,
+      "end": 306.08,
+      "text": " I want to tell you this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 306.08,
+      "end": 308.08,
+      "text": " And you can also use the overline."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 308.08,
+      "end": 310.08,
+      "text": " You can see the overline."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 310.08,
+      "end": 312.08,
+      "text": " But, these are all properties."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 312.08,
+      "end": 314.08,
+      "text": " I am telling you this in the user's use."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 314.08,
+      "end": 316.08,
+      "text": " You can see the font in italic."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 316.08,
+      "end": 318.08,
+      "text": " Here, I will put a code pen"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 318.08,
+      "end": 320.08,
+      "text": " in the link in the code pen."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 320.08,
+      "end": 322.08,
+      "text": " I will put the link in the code pen."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 322.08,
+      "end": 324.08,
+      "text": " And this code pen will tell you"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 324.08,
+      "end": 326.08,
+      "text": " which font family"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 326.08,
+      "end": 328.08,
+      "text": " is the font family."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 328.08,
+      "end": 330.08,
+      "text": " See, here,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 330.08,
+      "end": 332.08,
+      "text": " the size is the same,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 332.08,
+      "end": 334.08,
+      "text": " the size is the same,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 334.08,
+      "end": 336.08,
+      "text": " and you can see here,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 336.08,
+      "end": 338.08,
+      "text": " that this code pen is very similar to this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 338.08,
+      "end": 340.08,
+      "text": " So, your family is the same."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 340.08,
+      "end": 342.08,
+      "text": " Now, what happens when you do web development?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 342.08,
+      "end": 344.08,
+      "text": " You will want"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 344.08,
+      "end": 346.08,
+      "text": " to use some special fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 346.08,
+      "end": 348.08,
+      "text": " I use the same font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 348.08,
+      "end": 350.08,
+      "text": " I like it a lot."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 350.08,
+      "end": 354.08,
+      "text": " Yes, the same font name is also shown."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 354.08,
+      "end": 356.08,
+      "text": " And, you can use Google font"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 356.08,
+      "end": 358.08,
+      "text": " like this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 358.08,
+      "end": 360.08,
+      "text": " I will show you the font name of Google font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 360.08,
+      "end": 362.08,
+      "text": " So, you can see here,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 362.08,
+      "end": 364.08,
+      "text": " I will put a new tab in Google font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 364.08,
+      "end": 366.08,
+      "text": " And, as soon as I will put a font on Google font,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 366.08,
+      "end": 368.08,
+      "text": " I will put a font name of Google font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 368.08,
+      "end": 370.08,
+      "text": " If I put a button here,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 370.08,
+      "end": 372.08,
+      "text": " I hope I am spelling it correct."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 372.08,
+      "end": 374.08,
+      "text": " It is a button."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 374.08,
+      "end": 376.08,
+      "text": " It is also a button."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 376.08,
+      "end": 378.08,
+      "text": " And, here,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 378.08,
+      "end": 380.08,
+      "text": " why I don't get a button?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 380.08,
+      "end": 382.08,
+      "text": " This Arabic font is showing me."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 382.08,
+      "end": 383.08,
+      "text": " I will put it on home."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 383.08,
+      "end": 385.08,
+      "text": " I will put it here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 385.08,
+      "end": 387.08,
+      "text": " I am good."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 387.08,
+      "end": 389.08,
+      "text": " You can see,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 389.08,
+      "end": 391.08,
+      "text": " you can see the font name of Baloo Bhai,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 391.08,
+      "end": 393.08,
+      "text": " I will click here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 393.08,
+      "end": 395.08,
+      "text": " You can see,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 395.08,
+      "end": 397.08,
+      "text": " I want to use this font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 397.08,
+      "end": 399.08,
+      "text": " I will set it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 399.08,
+      "end": 401.08,
+      "text": " If I want to use it,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 401.08,
+      "end": 403.08,
+      "text": " I will simply click here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 403.08,
+      "end": 405.08,
+      "text": " I don't want the font name of the medium 51"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 405.08,
+      "end": 407.08,
+      "text": " or the normal one."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 407.08,
+      "end": 409.08,
+      "text": " I will click on the plus."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 409.08,
+      "end": 411.08,
+      "text": " And, I will put it here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 411.08,
+      "end": 413.08,
+      "text": " I will include two ways."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 413.08,
+      "end": 415.08,
+      "text": " Either, you can click through the link or through the import."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 415.08,
+      "end": 417.08,
+      "text": " If you are doing through the import,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 417.08,
+      "end": 419.08,
+      "text": " you can put style tag in the import statement."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 419.08,
+      "end": 421.08,
+      "text": " Because, I will show you."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 421.08,
+      "end": 423.08,
+      "text": " And, I hope I am not going fast."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 423.08,
+      "end": 425.08,
+      "text": " I am just trying."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 425.08,
+      "end": 427.08,
+      "text": " And, I will take time from you."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 427.08,
+      "end": 429.08,
+      "text": " I can teach you more things."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 429.08,
+      "end": 431.08,
+      "text": " So, you can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 431.08,
+      "end": 433.08,
+      "text": " I have done the import."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 433.08,
+      "end": 435.08,
+      "text": " Now, if I want to,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 435.08,
+      "end": 437.08,
+      "text": " I will comment this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 437.08,
+      "end": 439.08,
+      "text": " And, I will write a font family."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 439.08,
+      "end": 441.08,
+      "text": " I will apply it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 441.08,
+      "end": 443.08,
+      "text": " So, it is a little convenient to go to copy paste."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 443.08,
+      "end": 445.08,
+      "text": " And, see here, I have sent it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 445.08,
+      "end": 447.08,
+      "text": " I have given it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 447.08,
+      "end": 449.08,
+      "text": " I have not sent it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 449.08,
+      "end": 451.08,
+      "text": " You can see, this font is written here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 451.08,
+      "end": 453.08,
+      "text": " Here, I am going to write it here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 453.08,
+      "end": 455.08,
+      "text": " And, I will cut it in this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 455.08,
+      "end": 457.08,
+      "text": " And, I will also cut the font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 457.08,
+      "end": 459.08,
+      "text": " I have taught you two things."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 459.08,
+      "end": 461.08,
+      "text": " You can see, you will definitely want the font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 461.08,
+      "end": 463.08,
+      "text": " You have downloaded it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 463.08,
+      "end": 465.08,
+      "text": " And, I am seeing it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 465.08,
+      "end": 467.08,
+      "text": " Because, I have downloaded it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 467.08,
+      "end": 469.08,
+      "text": " You can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 469.08,
+      "end": 471.08,
+      "text": " I have found this font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 471.08,
+      "end": 473.08,
+      "text": " Now, if I want to use the link."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 473.08,
+      "end": 475.08,
+      "text": " I will copy this link."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 475.08,
+      "end": 477.08,
+      "text": " Then, I will add the import."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 477.08,
+      "end": 479.08,
+      "text": " And, I will also add it in my head tag."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 479.08,
+      "end": 481.08,
+      "text": " I will document it in the right click format."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 481.08,
+      "end": 483.08,
+      "text": " So, it is necessary spaces."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 483.08,
+      "end": 485.08,
+      "text": " And, you can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 485.08,
+      "end": 487.08,
+      "text": " I have included this font through this link."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 487.08,
+      "end": 489.08,
+      "text": " In my web page."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 489.08,
+      "end": 491.08,
+      "text": " I can include HTML through Bman."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 491.08,
+      "end": 493.08,
+      "text": " And, I want it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 493.08,
+      "end": 495.08,
+      "text": " I can include the style tag through Bman."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 495.08,
+      "end": 497.08,
+      "text": " I will also add the font."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 497.08,
+      "end": 499.08,
+      "text": " And, you can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 499.08,
+      "end": 501.08,
+      "text": " My son is intact."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 501.08,
+      "end": 503.08,
+      "text": " I have seen this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 503.08,
+      "end": 505.08,
+      "text": " You can see a lot of fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 505.08,
+      "end": 507.08,
+      "text": " I use the fonts a lot."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 507.08,
+      "end": 509.08,
+      "text": " To be honest, I have used the fonts a lot."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 509.08,
+      "end": 511.08,
+      "text": " I want to include the fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 511.08,
+      "end": 513.0799999999999,
+      "text": " I want to include the fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 513.0799999999999,
+      "end": 515.0799999999999,
+      "text": " I have always recommended you to include the fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 515.0799999999999,
+      "end": 517.0799999999999,
+      "text": " You can include the fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 517.0799999999999,
+      "end": 519.0799999999999,
+      "text": " I have included the fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 519.0799999999999,
+      "end": 521.0799999999999,
+      "text": " I have included the fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 521.0799999999999,
+      "end": 523.0799999999999,
+      "text": " The link and the import."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 523.08,
+      "end": 525.08,
+      "text": " You can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 525.08,
+      "end": 527.08,
+      "text": " I have included the fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 527.08,
+      "end": 529.08,
+      "text": " It is always recommended that you."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 529.08,
+      "end": 531.08,
+      "text": " Let me show you the link and then I am putting it in the import."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 531.08,
+      "end": 533.08,
+      "text": " You do not have to put it in both of them."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 533.08,
+      "end": 535.08,
+      "text": " You can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 535.08,
+      "end": 537.08,
+      "text": " In both of them."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 537.08,
+      "end": 539.08,
+      "text": " You can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 539.08,
+      "end": 541.08,
+      "text": " In both of them."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 541.08,
+      "end": 543.08,
+      "text": " You can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 543.08,
+      "end": 545.08,
+      "text": " In both of them."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 545.08,
+      "end": 547.08,
+      "text": " You can also include the fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 547.08,
+      "end": 549.08,
+      "text": " I have included the fonts."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 549.08,
+      "end": 551.08,
+      "text": " Now, you can see here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 551.08,
+      "end": 558.08,
+      "text": " I will simply write here pop-ins and make pop-ins first"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 558.08,
+      "end": 565.08,
+      "text": " and pop-ins you can use pop-ins for this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 565.08,
+      "end": 568.08,
+      "text": " I am using pop-ins for this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 568.08,
+      "end": 570.08,
+      "text": " but you can explore more of these"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 570.08,
+      "end": 574.08,
+      "text": " I am going to show you some guarantee"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 574.08,
+      "end": 577.08,
+      "text": " This was about font-since CSS"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 577.08,
+      "end": 580.08,
+      "text": " and I want to tell you about some other properties"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 580.08,
+      "end": 582.08,
+      "text": " One more property is font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 582.08,
+      "end": 584.08,
+      "text": " you can change font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 584.08,
+      "end": 586.08,
+      "text": " if I am talking about font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 586.08,
+      "end": 588.08,
+      "text": " I can use large and medium"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 588.08,
+      "end": 591.08,
+      "text": " X, model, X, model, X large"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 591.08,
+      "end": 594.08,
+      "text": " but I will recommend you to tick-cell units"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 594.08,
+      "end": 596.08,
+      "text": " and we will talk about more units"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 596.08,
+      "end": 598.08,
+      "text": " If I do 20 pixels here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 598.08,
+      "end": 601.08,
+      "text": " you can see that font will be a bit bigger"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 601.08,
+      "end": 603.08,
+      "text": " I will show you one thing"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 603.08,
+      "end": 605.08,
+      "text": " if I don't add any font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 605.08,
+      "end": 607.08,
+      "text": " I have not added any font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 607.08,
+      "end": 610.08,
+      "text": " so by default one size is h1"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 610.08,
+      "end": 612.08,
+      "text": " one size is paragraph"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 612.08,
+      "end": 615.08,
+      "text": " and this one is the default browser"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 615.08,
+      "end": 617.08,
+      "text": " and I will show you how to do it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 617.08,
+      "end": 619.08,
+      "text": " I will show you h1"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 619.08,
+      "end": 622.08,
+      "text": " you can see that font is selected"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 622.08,
+      "end": 624.08,
+      "text": " I will select the font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 624.08,
+      "end": 627.08,
+      "text": " and I will select font size 32 pixels"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 627.08,
+      "end": 629.08,
+      "text": " I will reset one here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 629.08,
+      "end": 631.08,
+      "text": " just in case"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 631.08,
+      "end": 633.08,
+      "text": " there is no value in the font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 633.08,
+      "end": 636.08,
+      "text": " if I write here 32 pixels is h1"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 636.08,
+      "end": 638.08,
+      "text": " and the paragraph is how much is the default font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 638.08,
+      "end": 640.08,
+      "text": " 16 pixels"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 640.08,
+      "end": 642.08,
+      "text": " now you can see 16 pixels is default font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 642.08,
+      "end": 644.08,
+      "text": " if I want my font size to be bigger"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 644.08,
+      "end": 646.08,
+      "text": " 20 pixels"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 646.08,
+      "end": 648.08,
+      "text": " then I will show you 20 pixels"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 648.08,
+      "end": 650.08,
+      "text": " and now you can see that"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 650.08,
+      "end": 652.08,
+      "text": " you are getting the font size of 20 pixels"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 652.08,
+      "end": 654.08,
+      "text": " this is the video on fonts"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 654.08,
+      "end": 656.08,
+      "text": " now you can select this and"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 656.08,
+      "end": 658.08,
+      "text": " through arrow keys"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 658.08,
+      "end": 660.08,
+      "text": " I am using arrow keys to increase the font"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 660.08,
+      "end": 662.08,
+      "text": " and I can use it now"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 662.08,
+      "end": 664.08,
+      "text": " to reduce the font"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 664.08,
+      "end": 666.08,
+      "text": " now you can see that"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 666.08,
+      "end": 668.08,
+      "text": " I can reduce the font"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 668.08,
+      "end": 670.08,
+      "text": " I have kept the arrow keys down"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 670.08,
+      "end": 672.08,
+      "text": " and now you can adjust the font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 672.08,
+      "end": 674.08,
+      "text": " I want to use 49 pixels"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 674.08,
+      "end": 678.08,
+      "text": " and I want to use font weight"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 678.08,
+      "end": 680.08,
+      "text": " not 90%"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 680.08,
+      "end": 682.08,
+      "text": " I want to use it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 682.08,
+      "end": 684.08,
+      "text": " 60%"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 684.08,
+      "end": 688.08,
+      "text": " then I want to set the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 688.08,
+      "end": 690.08,
+      "text": " if you like this style"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 690.08,
+      "end": 692.08,
+      "text": " then I will copy it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 692.08,
+      "end": 694.08,
+      "text": " I will try to understand what to do"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 694.08,
+      "end": 696.08,
+      "text": " if I reload it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 696.08,
+      "end": 698.08,
+      "text": " then all styles will go"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 698.08,
+      "end": 700.08,
+      "text": " because all styles are temporary"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 700.08,
+      "end": 702.08,
+      "text": " but if you want to use this style"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 702.08,
+      "end": 704.08,
+      "text": " then you can paste the paragraph"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 704.08,
+      "end": 706.08,
+      "text": " in this style"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 706.08,
+      "end": 708.08,
+      "text": " and this is the front"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 708.08,
+      "end": 710.08,
+      "text": " I will also reload"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 710.08,
+      "end": 712.08,
+      "text": " because I have paste the code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 712.08,
+      "end": 714.08,
+      "text": " but for now I will not use it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 714.08,
+      "end": 716.08,
+      "text": " so I hope you understand"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 716.08,
+      "end": 718.08,
+      "text": " how to use font size"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 718.08,
+      "end": 720.08,
+      "text": " now there is a concept of line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 720.08,
+      "end": 722.08,
+      "text": " I will do line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 722.08,
+      "end": 724.08,
+      "text": " 4"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 724.08,
+      "end": 726.08,
+      "text": " I have 4 lines"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 726.08,
+      "end": 728.08,
+      "text": " and I will have to add content"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 728.08,
+      "end": 730.08,
+      "text": " I will write another paragraph"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 730.08,
+      "end": 732.08,
+      "text": " and I will write lawm45"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 732.08,
+      "end": 734.08,
+      "text": " and I wrote lawm45"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 734.08,
+      "end": 736.08,
+      "text": " or you will tell me in the comment section"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 736.08,
+      "end": 738.08,
+      "text": " I will write it in 45"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 738.08,
+      "end": 740.08,
+      "text": " I will write it in 23"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 740.08,
+      "end": 742.08,
+      "text": " so you can see the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 742.08,
+      "end": 744.08,
+      "text": " will be here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 744.08,
+      "end": 746.08,
+      "text": " and the space is here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 746.08,
+      "end": 748.08,
+      "text": " because I will keep the line height 4"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 748.08,
+      "end": 750.08,
+      "text": " and I will write it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 750.08,
+      "end": 752.08,
+      "text": " I will write it in 1.4"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 752.08,
+      "end": 754.08,
+      "text": " or 1.8"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 754.08,
+      "end": 756.08,
+      "text": " you understand"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 756.08,
+      "end": 758.08,
+      "text": " the space is this line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 758.08,
+      "end": 760.08,
+      "text": " basically"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 760.08,
+      "end": 762.08,
+      "text": " if you want to increase the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 762.08,
+      "end": 764.08,
+      "text": " if you want to know what is the default line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 764.08,
+      "end": 766.08,
+      "text": " then I will write the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 766.08,
+      "end": 768.08,
+      "text": " and I will search the line height in the computer"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 768.08,
+      "end": 770.08,
+      "text": " line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 770.08,
+      "end": 772.08,
+      "text": " line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 772.08,
+      "end": 774.08,
+      "text": " I don't get the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 774.08,
+      "end": 776.08,
+      "text": " so this line height is not a compute"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 776.08,
+      "end": 778.08,
+      "text": " I will search in google"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 778.08,
+      "end": 780.08,
+      "text": " I will search in google"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 780.08,
+      "end": 782.08,
+      "text": " default line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 782.08,
+      "end": 784.08,
+      "text": " default line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 784.08,
+      "end": 786.08,
+      "text": " is about"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 786.08,
+      "end": 788.08,
+      "text": " 1.0 to 1.0"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 788.08,
+      "end": 790.08,
+      "text": " if you want to change the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 790.08,
+      "end": 792.08,
+      "text": " then you should increase the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 792.08,
+      "end": 794.08,
+      "text": " if you want to increase the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 794.08,
+      "end": 796.08,
+      "text": " or decrease the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 796.08,
+      "end": 798.08,
+      "text": " and you will help the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 798.08,
+      "end": 800.08,
+      "text": " in increasing the spacing"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 800.08,
+      "end": 802.08,
+      "text": " there is another property"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 802.08,
+      "end": 804.08,
+      "text": " and I will tell you that this is not used"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 804.08,
+      "end": 806.08,
+      "text": " and if I increase the line height"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 806.08,
+      "end": 808.08,
+      "text": " then what is happening here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 808.08,
+      "end": 810.08,
+      "text": " this is how the line height is"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 810.08,
+      "end": 812.08,
+      "text": " because it is the reason"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 812.08,
+      "end": 814.08,
+      "text": " you can use this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 814.08,
+      "end": 816.08,
+      "text": " so I will not use the line"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 816.08,
+      "end": 818.08,
+      "text": " I personally don't use this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 818.08,
+      "end": 820.08,
+      "text": " but this is the thing"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 820.08,
+      "end": 822.08,
+      "text": " which you should know"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 822.08,
+      "end": 824.08,
+      "text": " I want to tell you"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 824.08,
+      "end": 826.08,
+      "text": " that you all know"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 826.08,
+      "end": 828.08,
+      "text": " what you might"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 828.08,
+      "end": 830.08,
+      "text": " want to do"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 830.08,
+      "end": 832.08,
+      "text": " you want to capitalize the first"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 832.08,
+      "end": 833.08,
+      "text": " letter"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 833.08,
+      "end": 835.08,
+      "text": " so I want to know"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 835.08,
+      "end": 837.08,
+      "text": " how to do it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 837.08,
+      "end": 839.08,
+      "text": " if you want to do it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 839.08,
+      "end": 841.08,
+      "text": " then you will see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 841.08,
+      "end": 843.08,
+      "text": " I will show you"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 843.08,
+      "end": 845.08,
+      "text": " capitalize"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 845.08,
+      "end": 847.08,
+      "text": " first letter"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 847.08,
+      "end": 849.08,
+      "text": " I will write"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 849.08,
+      "end": 851.08,
+      "text": " H1"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 851.08,
+      "end": 853.08,
+      "text": " I will write H2"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 853.08,
+      "end": 855.08,
+      "text": " I will write H2"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 855.08,
+      "end": 857.08,
+      "text": " I will write H2"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 857.08,
+      "end": 859.08,
+      "text": " I will zoom"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 859.08,
+      "end": 861.08,
+      "text": " I will write H2"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 861.08,
+      "end": 863.08,
+      "text": " I will write"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 863.08,
+      "end": 865.08,
+      "text": " capitalize"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 865.08,
+      "end": 867.08,
+      "text": " I will write about"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 867.08,
+      "end": 869.08,
+      "text": " F1"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 869.08,
+      "end": 871.08,
+      "text": " I have smalled"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 871.08,
+      "end": 873.08,
+      "text": " F1"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 873.08,
+      "end": 875.08,
+      "text": " I will write"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 875.08,
+      "end": 877.08,
+      "text": " L over"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 877.08,
+      "end": 879.08,
+      "text": " K2"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 879.08,
+      "end": 881.08,
+      "text": " I will write"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 881.08,
+      "end": 883.08,
+      "text": " L over K2"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 883.08,
+      "end": 885.08,
+      "text": " I will write"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 885.08,
+      "end": 887.08,
+      "text": " K2"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 887.08,
+      "end": 889.08,
+      "text": " I will not say"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 889.08,
+      "end": 891.08,
+      "text": " everything"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 891.08,
+      "end": 893.08,
+      "text": " I will come"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 893.08,
+      "end": 895.08,
+      "text": " I hope"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 895.08,
+      "end": 897.08,
+      "text": " you will try"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 897.08,
+      "end": 899.08,
+      "text": " I have explained"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 899.08,
+      "end": 901.08,
+      "text": " text declaration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 901.08,
+      "end": 903.08,
+      "text": " if you want to"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 903.08,
+      "end": 905.08,
+      "text": " underline"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 905.08,
+      "end": 907.08,
+      "text": " text declaration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 907.08,
+      "end": 909.08,
+      "text": " text declaration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 909.08,
+      "end": 911.08,
+      "text": " you can see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 911.08,
+      "end": 913.08,
+      "text": " you can do"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 913.08,
+      "end": 915.08,
+      "text": " text declaration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 915.08,
+      "end": 917.08,
+      "text": " it is helpful"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 917.08,
+      "end": 919.08,
+      "text": " when you make navigation"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 919.08,
+      "end": 921.08,
+      "text": " and you can make navigation"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 921.08,
+      "end": 923.08,
+      "text": " when you hover"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 923.08,
+      "end": 925.08,
+      "text": " then you will change"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 925.08,
+      "end": 927.08,
+      "text": " line"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 927.08,
+      "end": 929.08,
+      "text": " you can do"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 929.08,
+      "end": 931.08,
+      "text": " I hope you will understand"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 931.08,
+      "end": 933.08,
+      "text": " write in the comments"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 933.08,
+      "end": 935.08,
+      "text": " if you understand"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 935.08,
+      "end": 937.08,
+      "text": " I will tell you"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 937.08,
+      "end": 939.08,
+      "text": " text declaration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 939.08,
+      "end": 941.08,
+      "text": " text declaration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 941.08,
+      "end": 943.08,
+      "text": " I will add"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 943.08,
+      "end": 945.08,
+      "text": " text declaration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 945.08,
+      "end": 947.08,
+      "text": " text declaration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 947.08,
+      "end": 949.08,
+      "text": " text declaration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 949.08,
+      "end": 951.08,
+      "text": " if you want"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 951.08,
+      "end": 953.08,
+      "text": " dotted"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 953.08,
+      "end": 955.08,
+      "text": " you can see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 955.08,
+      "end": 957.08,
+      "text": " you will not see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 957.08,
+      "end": 959.08,
+      "text": " if you want"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 959.08,
+      "end": 961.08,
+      "text": " underlining"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 961.08,
+      "end": 963.08,
+      "text": " there are"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 963.08,
+      "end": 965.08,
+      "text": " double"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 965.08,
+      "end": 967.08,
+      "text": " inherent"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 967.08,
+      "end": 969.08,
+      "text": " if I will"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 969.08,
+      "end": 971.08,
+      "text": " select"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 971.08,
+      "end": 973.08,
+      "text": " I will do"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 973.08,
+      "end": 975.08,
+      "text": " VVS"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 975.08,
+      "end": 977.08,
+      "text": " if you want"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 977.08,
+      "end": 979.08,
+      "text": " dashed"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 979.08,
+      "end": 981.08,
+      "text": " you can do"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 981.08,
+      "end": 983.08,
+      "text": " VVS"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 983.08,
+      "end": 985.08,
+      "text": " I will tell you"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 985.08,
+      "end": 987.08,
+      "text": " I have done"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 987.08,
+      "end": 989.08,
+      "text": " development"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 989.08,
+      "end": 991.08,
+      "text": " maybe"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 991.08,
+      "end": 993.08,
+      "text": " you will see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 993.08,
+      "end": 997.08,
+      "text": " change"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 997.08,
+      "end": 1001.08,
+      "text": " text"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1001.08,
+      "end": 1003.08,
+      "text": " that means"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1003.08,
+      "end": 1005.08,
+      "text": " you can name"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1005.08,
+      "end": 1007.08,
+      "text": " pay"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1007.08,
+      "end": 1011.08,
+      "text": " import"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1011.08,
+      "end": 1013.08,
+      "text": " your text"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1013.08,
+      "end": 1015.08,
+      "text": " the whole"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1015.08,
+      "end": 1017.08,
+      "text": " 10K"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1017.08,
+      "end": 1021.08,
+      "text": " interactive"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1021.08,
+      "end": 1026.08,
+      "text": " I will show you how to type this and I want to suggest it quickly."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1026.08,
+      "end": 1030.08,
+      "text": " I will write t, d, and th."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1030.08,
+      "end": 1034.08,
+      "text": " I will suggest it and I will write it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1034.08,
+      "end": 1036.08,
+      "text": " I want to write text decoration."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1036.08,
+      "end": 1038.08,
+      "text": " This is important."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1038.08,
+      "end": 1042.08,
+      "text": " Text, decoration, d, and th."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1042.08,
+      "end": 1044.08,
+      "text": " And this is also suggested."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1044.08,
+      "end": 1047.08,
+      "text": " Because you have taken t, d, and th."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1047.08,
+      "end": 1049.08,
+      "text": " Enter and you will get the same."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1049.08,
+      "end": 1052.08,
+      "text": " After that you will use the layer and do it here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1052.08,
+      "end": 1055.08,
+      "text": " If you are using it from the side, you can see that you are showing it here."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1055.08,
+      "end": 1057.08,
+      "text": " Now what do you want?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1057.08,
+      "end": 1060.08,
+      "text": " You can adjust the value of thickness."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1060.08,
+      "end": 1062.08,
+      "text": " I know that I will do this."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1062.08,
+      "end": 1065.08,
+      "text": " I have not done much of the work."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1065.08,
+      "end": 1067.08,
+      "text": " I have done much."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1067.08,
+      "end": 1069.08,
+      "text": " I will add it to the dotted layer."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1069.08,
+      "end": 1071.08,
+      "text": " I will put it in solid."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1071.08,
+      "end": 1074.08,
+      "text": " And now you can see that I have done more motifs."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1074.08,
+      "end": 1076.08,
+      "text": " I will add some value."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1076.08,
+      "end": 1078.08,
+      "text": " I will add some value."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1078.08,
+      "end": 1080.08,
+      "text": " I think 7 pixels is more than enough."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1080.08,
+      "end": 1082.08,
+      "text": " 7 pixels is way more than enough."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1082.08,
+      "end": 1084.08,
+      "text": " 7 pixels is more than enough."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1084.08,
+      "end": 1086.08,
+      "text": " 7 pixels is more than enough."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1086.08,
+      "end": 1088.08,
+      "text": " You have to do motifs."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1088.08,
+      "end": 1092.08,
+      "text": " If you want to do the text decoration,"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1092.08,
+      "end": 1096.08,
+      "text": " then you can use the thickness of the text."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1096.08,
+      "end": 1100.08,
+      "text": " After that I want to tell you about the text and property."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1100.08,
+      "end": 1102.08,
+      "text": " The text and property is the property."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1102.08,
+      "end": 1104.08,
+      "text": " I know that I will do 45 pixels."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1104.08,
+      "end": 1106.08,
+      "text": " You can add an indent."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1106.08,
+      "end": 1108.08,
+      "text": " You can add indent."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1108.08,
+      "end": 1112.08,
+      "text": " I want to show you the text and value of the text."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1112.08,
+      "end": 1114.08,
+      "text": " I will do less."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1114.08,
+      "end": 1116.08,
+      "text": " You can add indent."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1116.08,
+      "end": 1120.08,
+      "text": " Now it is going to be used to make blogs."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1120.08,
+      "end": 1122.08,
+      "text": " Text to overflow."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1122.08,
+      "end": 1124.08,
+      "text": " Text to overflow is the property."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1124.08,
+      "end": 1126.08,
+      "text": " Text to overflow is the property."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1126.08,
+      "end": 1130.08,
+      "text": " I will comment on some properties."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1130.08,
+      "end": 1136.08,
+      "text": " I want to do black."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1136.08,
+      "end": 1138.08,
+      "text": " I will do blue."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1138.08,
+      "end": 1142.08,
+      "text": " I want to choose text to overflow."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1142.08,
+      "end": 1144.08,
+      "text": " I will do wait."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1144.08,
+      "end": 1146.08,
+      "text": " I will do it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1146.08,
+      "end": 1148.08,
+      "text": " I will do it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1148.08,
+      "end": 1150.08,
+      "text": " I have done 45 pixels."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1150.08,
+      "end": 1152.08,
+      "text": " I will do it."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1152.08,
+      "end": 1156.08,
+      "text": " I will clip from the ellipses and clip from the ellipses."
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1156.08,
+      "end": 1159.08,
+      "text": " So what will happen? I will tell you the difference in the clip"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1159.08,
+      "end": 1162.08,
+      "text": " If I increase the width, it will be like this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1162.08,
+      "end": 1165.08,
+      "text": " And let's do the same for paragraph"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1165.08,
+      "end": 1168.08,
+      "text": " I think it is better to understand in paragraph"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1168.08,
+      "end": 1171.08,
+      "text": " So here I will give class and I will lower in class"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1171.08,
+      "end": 1174.08,
+      "text": " I will put in a style of dot and lower"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1174.08,
+      "end": 1175.08,
+      "text": " Okay"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1175.08,
+      "end": 1177.08,
+      "text": " And I will show you the same thing"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1177.08,
+      "end": 1179.08,
+      "text": " I will give you a text or one of its width"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1179.08,
+      "end": 1183.08,
+      "text": " First of all I will give you a border of 2 pixel solid red"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1183.08,
+      "end": 1186.08,
+      "text": " And then I will give it a width of 45 pixels"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1186.08,
+      "end": 1189.08,
+      "text": " And let's see how it looks"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1189.08,
+      "end": 1191.08,
+      "text": " Now what will happen in this paragraph?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1191.08,
+      "end": 1194.08,
+      "text": " If you have text overflow, then do ellipses"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1194.08,
+      "end": 1196.08,
+      "text": " Now here one more thing is important"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1196.08,
+      "end": 1198.08,
+      "text": " You have to overflow the hidden"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1198.08,
+      "end": 1201.08,
+      "text": " Which says that if you are overflowing with a box"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1201.08,
+      "end": 1202.08,
+      "text": " What is your element?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1202.08,
+      "end": 1204.08,
+      "text": " You want scroll, you want hidden"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1204.08,
+      "end": 1206.08,
+      "text": " So you see I have hidden the overflow from ellipses"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1206.08,
+      "end": 1208.08,
+      "text": " And if I clip it, I will show you"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1208.08,
+      "end": 1210.08,
+      "text": " Change the value of this clip"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1210.08,
+      "end": 1213.08,
+      "text": " So here I have just copied it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1213.08,
+      "end": 1215.08,
+      "text": " So this is the other properties"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1215.08,
+      "end": 1217.08,
+      "text": " I want to tell you another property"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1217.08,
+      "end": 1219.08,
+      "text": " And that is word break"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1219.08,
+      "end": 1221.08,
+      "text": " So I will do one thing, I will do it in 145"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1221.08,
+      "end": 1223.08,
+      "text": " I will do it in some way"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1223.08,
+      "end": 1225.08,
+      "text": " And I will write word break"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1225.08,
+      "end": 1228.08,
+      "text": " And if I break in word break, then you can see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1228.08,
+      "end": 1231.08,
+      "text": " If I don't break in word break, then what happens?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1231.08,
+      "end": 1233.08,
+      "text": " Then look, the dollar is going down"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1233.08,
+      "end": 1235.08,
+      "text": " If I break in word break, then what will happen?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1235.08,
+      "end": 1236.08,
+      "text": " Then break in word break"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1236.08,
+      "end": 1238.08,
+      "text": " DOL, and OR"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1238.08,
+      "end": 1241.08,
+      "text": " If you want your words break, then you can use this property"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1241.08,
+      "end": 1242.08,
+      "text": " Word break break"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1242.08,
+      "end": 1244.08,
+      "text": " Then there is a text line property"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1244.08,
+      "end": 1245.08,
+      "text": " I want to center it from the letters"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1245.08,
+      "end": 1247.08,
+      "text": " So I will put text line center here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1247.08,
+      "end": 1249.08,
+      "text": " I will put text line center"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1249.08,
+      "end": 1250.08,
+      "text": " Now you see it is center"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1250.08,
+      "end": 1252.08,
+      "text": " If I reload it, then it will go up for sure"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1252.08,
+      "end": 1255.08,
+      "text": " So I will put the H2 in it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1255.08,
+      "end": 1259.08,
+      "text": " And I will put text line center"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1259.08,
+      "end": 1262.08,
+      "text": " So here automatically I am suggesting"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1262.08,
+      "end": 1264.08,
+      "text": " And I am taking it to my own property"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1264.08,
+      "end": 1266.08,
+      "text": " Which is very important for me"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1266.08,
+      "end": 1270.08,
+      "text": " And if I am coding, then you can see it is about the center"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1270.08,
+      "end": 1272.08,
+      "text": " I hope you understood this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1272.08,
+      "end": 1275.08,
+      "text": " So these were all the text properties"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1275.08,
+      "end": 1277.08,
+      "text": " Now here, text properties are very important"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1277.08,
+      "end": 1279.08,
+      "text": " Because if you want to make good websites"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1279.08,
+      "end": 1281.08,
+      "text": " Tell everyone about the text"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1281.08,
+      "end": 1284.08,
+      "text": " Then you will have to control your text"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1284.08,
+      "end": 1286.08,
+      "text": " So these were some text properties"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1286.08,
+      "end": 1288.08,
+      "text": " I will give you a link in the description"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1288.08,
+      "end": 1291.08,
+      "text": " Where you will learn to learn about these things"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1291.08,
+      "end": 1293.08,
+      "text": " And I have read all these things in this video"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1293.08,
+      "end": 1296.08,
+      "text": " And I will give you a lot of intuitive things"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1296.08,
+      "end": 1299.08,
+      "text": " So I will move the colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1299.08,
+      "end": 1302.08,
+      "text": " And tell you what colors are used to do"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1302.08,
+      "end": 1303.08,
+      "text": " So let's do one thing"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1303.08,
+      "end": 1307.08,
+      "text": " Let's make a new HTML file"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1308.08,
+      "end": 1312.08,
+      "text": " Because we have made a lot of mistakes"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1312.08,
+      "end": 1314.08,
+      "text": " Okay, let's start with the point"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1314.08,
+      "end": 1315.08,
+      "text": " Obviously this is not a good website"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1315.08,
+      "end": 1317.08,
+      "text": " Just to learn about the concept"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1317.08,
+      "end": 1320.08,
+      "text": " And we will make good websites"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1320.08,
+      "end": 1322.08,
+      "text": " Okay, let's talk about the colors today"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1322.08,
+      "end": 1325.08,
+      "text": " So here I will add the heading"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1325.08,
+      "end": 1327.08,
+      "text": " And I will add some heading"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1327.08,
+      "end": 1328.08,
+      "text": " I don't know if it is good"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1328.08,
+      "end": 1331.08,
+      "text": " So I will add some subtlety"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1331.08,
+      "end": 1333.08,
+      "text": " Now I will add the style"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1333.08,
+      "end": 1336.08,
+      "text": " I will add the style of the capital"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1336.08,
+      "end": 1338.08,
+      "text": " And I will write what I will do here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1338.08,
+      "end": 1342.08,
+      "text": " Let's learn about colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1342.08,
+      "end": 1345.08,
+      "text": " Now I will change the color of H1"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1345.08,
+      "end": 1346.08,
+      "text": " So I will say H1"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1346.08,
+      "end": 1349.08,
+      "text": " I used the element selector as a format document"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1349.08,
+      "end": 1352.08,
+      "text": " I will red it in the color of the element selector"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1352.08,
+      "end": 1354.08,
+      "text": " Okay, C, O, L, O, R and red"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1354.08,
+      "end": 1356.08,
+      "text": " And obviously you guys did right"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1356.08,
+      "end": 1358.08,
+      "text": " Here the color is"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1358.08,
+      "end": 1360.08,
+      "text": " I want to preview the color storage"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1360.08,
+      "end": 1363.08,
+      "text": " Let's learn about colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1363.08,
+      "end": 1366.08,
+      "text": " You guys have seen this red color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1366.08,
+      "end": 1367.08,
+      "text": " No surprises there"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1367.08,
+      "end": 1369.08,
+      "text": " Now I can arrange it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1369.08,
+      "end": 1370.08,
+      "text": " Yes I can"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1370.08,
+      "end": 1372.08,
+      "text": " And you can see the color of the orange"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1372.08,
+      "end": 1375.08,
+      "text": " Who can use this color keyword"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1375.08,
+      "end": 1377.08,
+      "text": " You can see this color keyword"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1377.08,
+      "end": 1380.08,
+      "text": " You can see the color of the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1380.08,
+      "end": 1382.08,
+      "text": " The color keyword is in CSS"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1382.08,
+      "end": 1384.08,
+      "text": " And I am telling you the details"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1384.08,
+      "end": 1386.08,
+      "text": " I am telling you the details"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1386.08,
+      "end": 1388.08,
+      "text": " I have a color in my mind"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1388.08,
+      "end": 1389.08,
+      "text": " Like light blue"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1389.08,
+      "end": 1390.08,
+      "text": " I have written the light blue"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1390.08,
+      "end": 1392.08,
+      "text": " So I will show you how to do it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1392.08,
+      "end": 1394.08,
+      "text": " You guys can see here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1394.08,
+      "end": 1396.08,
+      "text": " I will write the dark yellow"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1396.08,
+      "end": 1398.08,
+      "text": " And you guys can see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1398.08,
+      "end": 1400.08,
+      "text": " I don't know how to do it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1400.08,
+      "end": 1402.08,
+      "text": " Because you guys can see here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1402.08,
+      "end": 1404.08,
+      "text": " Is it red?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1404.08,
+      "end": 1405.08,
+      "text": " Yes it is"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1405.08,
+      "end": 1407.08,
+      "text": " Is it dark grey?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1407.08,
+      "end": 1408.08,
+      "text": " It is dark grey"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1408.08,
+      "end": 1409.08,
+      "text": " It is dark green"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1409.08,
+      "end": 1410.08,
+      "text": " So why not dark yellow?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1410.08,
+      "end": 1412.08,
+      "text": " So what happens is"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1412.08,
+      "end": 1413.08,
+      "text": " What happens in CSS?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1413.08,
+      "end": 1414.08,
+      "text": " There are some color keywords"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1414.08,
+      "end": 1416.08,
+      "text": " And I will show you the code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1416.08,
+      "end": 1417.08,
+      "text": " I will show you the code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1417.08,
+      "end": 1418.08,
+      "text": " You guys can see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1418.08,
+      "end": 1420.08,
+      "text": " The code pen is not written"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1420.08,
+      "end": 1422.08,
+      "text": " I mean it is very common"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1422.08,
+      "end": 1424.08,
+      "text": " Common sense is that"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1424.08,
+      "end": 1426.08,
+      "text": " You guys can see here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1426.08,
+      "end": 1434.08,
+      "text": " The colors of the colors are in CSS"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1434.08,
+      "end": 1436.08,
+      "text": " It is a comprehensive list"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1436.08,
+      "end": 1437.08,
+      "text": " So let's do this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1437.08,
+      "end": 1440.08,
+      "text": " You guys can see here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1440.08,
+      "end": 1442.08,
+      "text": " You can see here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1442.08,
+      "end": 1444.08,
+      "text": " I thought to do this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1444.08,
+      "end": 1446.08,
+      "text": " I know you guys will do this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1446.08,
+      "end": 1448.08,
+      "text": " So this is the color keyword"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1448.08,
+      "end": 1451.08,
+      "text": " So the color is easier for us"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1451.08,
+      "end": 1453.08,
+      "text": " I will put a good color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1453.08,
+      "end": 1455.08,
+      "text": " The color is easy for us"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1455.08,
+      "end": 1457.08,
+      "text": " I will turn it over here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1457.08,
+      "end": 1459.08,
+      "text": " I will turn it over here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1459.08,
+      "end": 1461.08,
+      "text": " I will use the color keyword here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1461.08,
+      "end": 1463.08,
+      "text": " But what happens?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1463.08,
+      "end": 1465.08,
+      "text": " The colors are millions of colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1465.08,
+      "end": 1467.08,
+      "text": " If you want to give a particular color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1467.08,
+      "end": 1469.08,
+      "text": " I will give you a hex color code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1469.08,
+      "end": 1471.08,
+      "text": " What is a hex color code?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1471.08,
+      "end": 1473.08,
+      "text": " A way to represent a hex color code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1473.08,
+      "end": 1475.08,
+      "text": " I will show you three ways"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1475.08,
+      "end": 1477.08,
+      "text": " Because it is very common"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1477.08,
+      "end": 1479.08,
+      "text": " To show the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1479.08,
+      "end": 1481.08,
+      "text": " I will do one thing"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1481.08,
+      "end": 1483.08,
+      "text": " I will write a paragraph"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1483.08,
+      "end": 1487.08,
+      "text": " The color can be represented in"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1487.08,
+      "end": 1490.08,
+      "text": " And here first I will make an ordered list"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1490.08,
+      "end": 1493.08,
+      "text": " I will write an OLL in the Eclist item"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1493.08,
+      "end": 1494.08,
+      "text": " And I will write here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1494.08,
+      "end": 1496.08,
+      "text": " Color codes"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1496.08,
+      "end": 1498.08,
+      "text": " Okay"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1498.08,
+      "end": 1499.08,
+      "text": " So the color keyword"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1499.08,
+      "end": 1501.08,
+      "text": " And here the hex color codes"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1501.08,
+      "end": 1504.08,
+      "text": " I have a hex color code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1504.08,
+      "end": 1507.08,
+      "text": " And then I will put it in the LI"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1507.08,
+      "end": 1509.08,
+      "text": " RGB"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1509.08,
+      "end": 1511.08,
+      "text": " Then I will put LI in RGBA"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1511.08,
+      "end": 1515.08,
+      "text": " And then I will put LI in HSLHU"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1515.08,
+      "end": 1517.08,
+      "text": " Saturation and Lightness"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1517.08,
+      "end": 1519.08,
+      "text": " So here you can see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1519.08,
+      "end": 1520.08,
+      "text": " What is the color?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1520.08,
+      "end": 1522.08,
+      "text": " If I am doing this through the keywords"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1522.08,
+      "end": 1524.08,
+      "text": " How do I show you?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1524.08,
+      "end": 1525.08,
+      "text": " I will show you this way"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1525.08,
+      "end": 1528.08,
+      "text": " You can use this color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1528.08,
+      "end": 1530.08,
+      "text": " If I write here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1530.08,
+      "end": 1532.08,
+      "text": " I will write a hashtag"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1532.08,
+      "end": 1535.08,
+      "text": " And I will not choose random color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1535.08,
+      "end": 1538.08,
+      "text": " I will go to the hex color code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1538.08,
+      "end": 1540.08,
+      "text": " And here many colors have been added"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1540.08,
+      "end": 1543.08,
+      "text": " You can give a hex color code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1543.08,
+      "end": 1546.08,
+      "text": " And a hex color code is generated"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1546.08,
+      "end": 1548.08,
+      "text": " Here it is shown"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1548.08,
+      "end": 1550.08,
+      "text": " And if you want to take this color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1550.08,
+      "end": 1551.08,
+      "text": " I have chosen this color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1551.08,
+      "end": 1553.08,
+      "text": " Wow, this color is so good"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1553.08,
+      "end": 1554.08,
+      "text": " I have chosen this color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1554.08,
+      "end": 1556.08,
+      "text": " So I will copy this color code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1556.08,
+      "end": 1557.08,
+      "text": " Okay"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1557.08,
+      "end": 1559.08,
+      "text": " And I will generate the exact same color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1559.08,
+      "end": 1560.08,
+      "text": " Then I will write this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1560.08,
+      "end": 1562.08,
+      "text": " And you can see here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1562.08,
+      "end": 1563.08,
+      "text": " Here the green color is here"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1563.08,
+      "end": 1566.08,
+      "text": " So the hex color is one way to represent the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1566.08,
+      "end": 1568.08,
+      "text": " Which is used by the hex values"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1568.08,
+      "end": 1569.08,
+      "text": " Now"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1569.08,
+      "end": 1571.08,
+      "text": " A particular hex color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1571.08,
+      "end": 1572.08,
+      "text": " RGB will be available"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1572.08,
+      "end": 1574.08,
+      "text": " If it is a very common color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1574.08,
+      "end": 1576.08,
+      "text": " Red will be the color of the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1576.08,
+      "end": 1578.08,
+      "text": " So if you want to use any color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1578.08,
+      "end": 1580.08,
+      "text": " Then you will be given the code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1580.08,
+      "end": 1582.08,
+      "text": " Now you can give the code in RGB"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1582.08,
+      "end": 1584.08,
+      "text": " You can give the code in color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1584.08,
+      "end": 1585.08,
+      "text": " Through the color keyword"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1585.08,
+      "end": 1586.08,
+      "text": " This red blue"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1586.08,
+      "end": 1588.08,
+      "text": " Or you can give it to RGB"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1588.08,
+      "end": 1590.08,
+      "text": " RGB A or HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1590.08,
+      "end": 1592.08,
+      "text": " So this is the hex color code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1592.08,
+      "end": 1594.08,
+      "text": " Now I will tell you how to use RGB"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1594.08,
+      "end": 1596.08,
+      "text": " If you want to use RGB"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1596.08,
+      "end": 1598.08,
+      "text": " Then you write a color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1598.08,
+      "end": 1599.08,
+      "text": " And RGB"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1599.08,
+      "end": 1601.08,
+      "text": " And here the value of red is 0 to 2500"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1601.08,
+      "end": 1602.08,
+      "text": " As you know"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1602.08,
+      "end": 1605.08,
+      "text": " I write 2300 to 0 to 2500"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1605.08,
+      "end": 1608.08,
+      "text": " And here the value of blue is 0 to 2500"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1608.08,
+      "end": 1609.08,
+      "text": " And you can make this color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1609.08,
+      "end": 1611.08,
+      "text": " Now if you will hover"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1611.08,
+      "end": 1613.08,
+      "text": " Then you will see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1613.08,
+      "end": 1615.08,
+      "text": " And you can generate any color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1615.08,
+      "end": 1617.08,
+      "text": " Or RGB values are also changed"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1617.08,
+      "end": 1619.08,
+      "text": " So you can generate any color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1619.08,
+      "end": 1621.08,
+      "text": " So this is the value of RGB"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1621.08,
+      "end": 1623.08,
+      "text": " Or if it is red"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1623.08,
+      "end": 1625.08,
+      "text": " If it is green"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1625.08,
+      "end": 1626.08,
+      "text": " Then this color is made"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1626.08,
+      "end": 1628.08,
+      "text": " If you want to make white"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1628.08,
+      "end": 1630.08,
+      "text": " Then 2500 to 2500 to 2500"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1630.08,
+      "end": 1631.08,
+      "text": " All colors will be white"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1631.08,
+      "end": 1632.08,
+      "text": " If you want to make black"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1632.08,
+      "end": 1634.08,
+      "text": " Then you can add dark, 0, 0, 0"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1634.08,
+      "end": 1636.08,
+      "text": " And the value of the color will be different"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1636.08,
+      "end": 1638.08,
+      "text": " So RGB is a particular color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1638.08,
+      "end": 1640.08,
+      "text": " You can use it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1640.08,
+      "end": 1642.08,
+      "text": " This is the way to represent the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1642.08,
+      "end": 1644.08,
+      "text": " Another way to represent the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1644.08,
+      "end": 1646.08,
+      "text": " RGB A"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1646.08,
+      "end": 1648.08,
+      "text": " And RGB is the same"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1648.08,
+      "end": 1650.08,
+      "text": " In RGB, RGB is the same"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1650.08,
+      "end": 1652.08,
+      "text": " It changes only one thing"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1652.08,
+      "end": 1653.08,
+      "text": " It is alpha"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1653.08,
+      "end": 1655.08,
+      "text": " And what is alpha value?"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1655.08,
+      "end": 1656.08,
+      "text": " It is done from 0 to 1"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1656.08,
+      "end": 1658.08,
+      "text": " If I show it to 0.5"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1658.08,
+      "end": 1660.08,
+      "text": " I will show you"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1660.08,
+      "end": 1661.08,
+      "text": " And I will do this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1661.08,
+      "end": 1663.08,
+      "text": " I will show it to 0.5"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1663.08,
+      "end": 1665.08,
+      "text": " You can see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1665.08,
+      "end": 1667.08,
+      "text": " It is changing the value of the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1667.08,
+      "end": 1669.08,
+      "text": " And the white is the same"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1669.08,
+      "end": 1671.08,
+      "text": " If I show it to 0.5"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1671.08,
+      "end": 1673.08,
+      "text": " Then you can see"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1673.08,
+      "end": 1675.08,
+      "text": " Alpha is the same"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1675.08,
+      "end": 1677.08,
+      "text": " Alpha is the same"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1677.08,
+      "end": 1679.08,
+      "text": " If I show it to 0.5"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1679.08,
+      "end": 1681.08,
+      "text": " Then it is light"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1681.08,
+      "end": 1685.08,
+      "text": " Now you have an HSL equivalent"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1685.08,
+      "end": 1689.08,
+      "text": " If I tell you what is the use of the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1689.08,
+      "end": 1691.08,
+      "text": " The first thing is that the color is used"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1691.08,
+      "end": 1693.08,
+      "text": " The next thing is the hex color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1693.08,
+      "end": 1695.08,
+      "text": " Because they make designs"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1695.08,
+      "end": 1699.08,
+      "text": " They use the hex color codes"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1699.08,
+      "end": 1701.08,
+      "text": " And when they use the hex color codes"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1701.08,
+      "end": 1703.08,
+      "text": " We use the exact color of the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1703.08,
+      "end": 1707.08,
+      "text": " In our design, we use the hex color codes"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1707.08,
+      "end": 1709.08,
+      "text": " To get the hex color codes"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1709.08,
+      "end": 1713.08,
+      "text": " So we will get the value"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1713.08,
+      "end": 1715.08,
+      "text": " We will not use it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1715.08,
+      "end": 1717.08,
+      "text": " If we tell you that RGB is the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1717.08,
+      "end": 1719.08,
+      "text": " We will give you values"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1719.08,
+      "end": 1721.08,
+      "text": " If you tell us that RGB is the color of the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1721.08,
+      "end": 1723.08,
+      "text": " We will use it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1723.08,
+      "end": 1725.08,
+      "text": " We will not use it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1725.08,
+      "end": 1727.08,
+      "text": " We will make the exact color of the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1727.08,
+      "end": 1729.08,
+      "text": " If any developer has used the hex color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1729.08,
+      "end": 1731.08,
+      "text": " In our website"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1731.08,
+      "end": 1733.08,
+      "text": " We will use the exact color codes"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1733.08,
+      "end": 1735.08,
+      "text": " We will use the hex color code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1735.08,
+      "end": 1737.08,
+      "text": " Or the RGB values"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1737.08,
+      "end": 1739.08,
+      "text": " Or the RGB values"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1739.08,
+      "end": 1741.08,
+      "text": " We will use the HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1741.08,
+      "end": 1743.08,
+      "text": " You know, the best solution is the case"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1743.08,
+      "end": 1745.08,
+      "text": " I personally don't use the HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1745.08,
+      "end": 1747.08,
+      "text": " But the HSL is available in the use"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1747.08,
+      "end": 1749.08,
+      "text": " Now you guys want to know"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1749.08,
+      "end": 1751.08,
+      "text": " The HLHU which represents the type of color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1751.08,
+      "end": 1753.08,
+      "text": " It means"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1753.08,
+      "end": 1755.08,
+      "text": " How much intensity is the purity"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1755.08,
+      "end": 1757.08,
+      "text": " And the L that determines the lightness"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1757.08,
+      "end": 1759.08,
+      "text": " Now you can see the HSL color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1759.08,
+      "end": 1761.08,
+      "text": " If you want to make a choice"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1761.08,
+      "end": 1763.08,
+      "text": " I will copy the color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1763.08,
+      "end": 1765.08,
+      "text": " And I will show you"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1765.08,
+      "end": 1767.08,
+      "text": " Personally, I am not a big fan of HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1767.08,
+      "end": 1769.08,
+      "text": " But I will give you some colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1769.08,
+      "end": 1771.08,
+      "text": " So you have to apply this HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1771.08,
+      "end": 1773.08,
+      "text": " And you will have to hover"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1773.08,
+      "end": 1775.08,
+      "text": " If you change it, you will change it in HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1775.08,
+      "end": 1777.08,
+      "text": " If you want to change it"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1777.08,
+      "end": 1779.08,
+      "text": " You can also give this alpha"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1779.08,
+      "end": 1781.08,
+      "text": " So HSL is also available"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1781.08,
+      "end": 1783.08,
+      "text": " But again"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1783.08,
+      "end": 1785.08,
+      "text": " You should know that HSL is also available"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1785.08,
+      "end": 1787.08,
+      "text": " You can also give alpha value"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1787.08,
+      "end": 1789.08,
+      "text": " From some way"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1789.08,
+      "end": 1791.08,
+      "text": " But I can add HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1791.08,
+      "end": 1793.08,
+      "text": " But again"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1793.08,
+      "end": 1795.08,
+      "text": " We will use the HLHU for the HLHU"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1795.08,
+      "end": 1797.08,
+      "text": " Because if you are making your website"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1797.08,
+      "end": 1799.08,
+      "text": " You have full creative control"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1799.08,
+      "end": 1801.08,
+      "text": " And what color you are using"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1801.08,
+      "end": 1803.08,
+      "text": " So this was about color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1803.08,
+      "end": 1805.08,
+      "text": " If you want to add color in background"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1805.08,
+      "end": 1807.08,
+      "text": " Then we will use the same thing"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1807.08,
+      "end": 1809.08,
+      "text": " In background color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1809.08,
+      "end": 1811.08,
+      "text": " And exactly the same color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1811.08,
+      "end": 1813.08,
+      "text": " For example, if you want to give background color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1813.08,
+      "end": 1815.08,
+      "text": " You can also give HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1815.08,
+      "end": 1817.08,
+      "text": " You can also give this"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1817.08,
+      "end": 1819.08,
+      "text": " You can give color keywords"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1819.08,
+      "end": 1821.08,
+      "text": " You can give X-code"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1821.08,
+      "end": 1823.08,
+      "text": " You can give sky's limit"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1823.08,
+      "end": 1825.08,
+      "text": " Your choice"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1825.08,
+      "end": 1827.08,
+      "text": " You will say it is my choice"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1827.08,
+      "end": 1829.08,
+      "text": " I will use the same color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1829.08,
+      "end": 1831.08,
+      "text": " If you want to make a woman"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1831.08,
+      "end": 1833.08,
+      "text": " You will say it is my choice"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1833.08,
+      "end": 1835.08,
+      "text": " You can also make a woman's choice"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1835.08,
+      "end": 1837.08,
+      "text": " You can use the same color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1837.08,
+      "end": 1839.08,
+      "text": " Now you will use the border color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1839.08,
+      "end": 1841.08,
+      "text": " And your text decoration"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1841.08,
+      "end": 1843.08,
+      "text": " The color you are using"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1843.08,
+      "end": 1845.08,
+      "text": " The border color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1845.08,
+      "end": 1847.08,
+      "text": " And then there are many colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1847.08,
+      "end": 1849.08,
+      "text": " And here we will study the colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1849.08,
+      "end": 1851.08,
+      "text": " And we can use the values of the area"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1851.08,
+      "end": 1853.08,
+      "text": " That was about color since the HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1853.08,
+      "end": 1855.08,
+      "text": " Now there are many things"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1855.08,
+      "end": 1857.08,
+      "text": " How to read the HSL"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1857.08,
+      "end": 1859.08,
+      "text": " Exactly how to make a particular color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1859.08,
+      "end": 1861.08,
+      "text": " How to make a particular color"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1861.08,
+      "end": 1863.08,
+      "text": " So that will be a lot of design"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1863.08,
+      "end": 1865.08,
+      "text": " and design lessons"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1865.08,
+      "end": 1867.08,
+      "text": " You will see the things"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1867.08,
+      "end": 1869.08,
+      "text": " You will see the things"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1869.08,
+      "end": 1871.08,
+      "text": " I hope that this long video"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1871.08,
+      "end": 1873.08,
+      "text": " has been explained in font and colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1873.08,
+      "end": 1875.08,
+      "text": " Because many people said"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1875.08,
+      "end": 1877.08,
+      "text": " that videos are small"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1877.08,
+      "end": 1879.08,
+      "text": " So I have tried to share a long video"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1879.08,
+      "end": 1881.08,
+      "text": " in font and colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1881.08,
+      "end": 1883.08,
+      "text": " I want to share a long video"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1883.08,
+      "end": 1885.08,
+      "text": " in font and colors"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1885.08,
+      "end": 1887.08,
+      "text": " And I don't want to miss the videos"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1887.08,
+      "end": 1889.08,
+      "text": " Because it is very wrong"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1889.08,
+      "end": 1891.08,
+      "text": " You can access this playlist"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1891.08,
+      "end": 1893.08,
+      "text": " And click on the link"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1893.08,
+      "end": 1895.08,
+      "text": " And save this video"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1895.08,
+      "end": 1897.08,
+      "text": " Like this video"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1897.08,
+      "end": 1899.08,
+      "text": " Share this video with your friends"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1899.08,
+      "end": 1901.08,
+      "text": " And name both of you"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1901.08,
+      "end": 1903.08,
+      "text": " And prepare the next video"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1903.08,
+      "end": 1905.08,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1905.08,
+      "end": 1907.08,
+      "text": " And I will see you next time"
+    },
+    {
+      "number": "19",
+      "title": "CSS Fonts, Text & Color Properties",
+      "start": 1913.08,
+      "end": 1915.08,
+      "text": " Bye"
+    }
+  ],
+  "text": " Today's video will be seen in the form and color of the font. In this video, I will tell you guys that the external fonts can be used in your website. We will know how to change the font sizes. What are the concept of the font and what are these? And I will tell you all these examples with this video. Let's go to the video screen. Let's roll the intro. Today's video will be a very important video. Because in this video, I will tell you a font and color of the font. And you will be able to make any website in your life. The fonts and colors definitely will be used in your life. So, what I will do here is try and take a new font. In this video, I will make a folder of the video. I will click on the top right and then I will click on the top right. You can see here. I have made a file from the index.html. I will write the internal CSS. Because I don't want to make a style sheet. So that you can write all the details on the same page. So, here I will make a div. I will write h1 in this div. I will write h1 in the font. And I will put a paragraph in this. This is a video on fonts. Now I want to tell you guys that if you don't want to access the playlist, then you can click on the bookmark. You can save it by clicking here. And with that, you can see the source code update. You have updated all the videos on the source code. So, I will give the source code to the time to time update. I will show it to you guys if you see it. So, no surprises. Here, font and this is the video on font. But the fun thing is that you can change the font. Many people here don't know what font is. This is a font. And this is a font. And this is a font. So, if you have a text appear, then it appears because of font. So, if we want to change the font, then we use the font family. I can write a style tag here. Let's do the font family. Now, there are many options for this. I know that C.O.G.I and its development are getting me. These are the common separated values. Which you will try to use here. If you don't have font up, then you will try to use this one. And so on. So, these are the main font. C.O.G.I and the development of TAHOMA, Gen.E, WARDANA, Sensor. These are the main font. So, you can see here, you will see this font change. If I want my H1, I will change the font family. Now, I want the time is new. I will change the font family time. And I think by default, the time is new. But let's try something else. And here, I will write the font family. So, let's do a Lucida Sans. Lucida Sans and the font family set. So, let's see here, I have changed the font. This is better. So, compared to, if I say, the font was set here. So, you can change the font from the font family. Now, whenever we add font family, then it is said that whenever you are adding font family, then we will add one generic font family. So, if the user's computer is not in font, then it is not visible. So, it is suggested that times new Roman, CCO, UY, Sans, and so on. You can also use font family. So, you can use font here. Now, fonts are related to us. I have properties. If I want to font style, I want to add it. I can add bold details to my font style. I have added font style. I can do it like this. We have one in font style. There is one in font style. And one in font style. There is one in font style. We have to use font weight. If I want to use it, then I can't use it in the underline. I have to use it in the underline. I have to use it in the text decoration. So, these are the values. Now, usually, we use it in the italic. We will use font style. When we use font, we get a lot of properties related to font. And I want to tell you the font weight. These are all the values. Bolder, lighter, and you can also add values. See, this is a bit thick. You can use it to bolder. You can use font style, italic, normal. And if you want to underline, then you can use text decoration. So, text decoration is a property that you can use in the underline. I want to tell you this. And you can also use the overline. You can see the overline. But, these are all properties. I am telling you this in the user's use. You can see the font in italic. Here, I will put a code pen in the link in the code pen. I will put the link in the code pen. And this code pen will tell you which font family is the font family. See, here, the size is the same, the size is the same, and you can see here, that this code pen is very similar to this. So, your family is the same. Now, what happens when you do web development? You will want to use some special fonts. I use the same font. I like it a lot. Yes, the same font name is also shown. And, you can use Google font like this. I will show you the font name of Google font. So, you can see here, I will put a new tab in Google font. And, as soon as I will put a font on Google font, I will put a font name of Google font. If I put a button here, I hope I am spelling it correct. It is a button. It is also a button. And, here, why I don't get a button? This Arabic font is showing me. I will put it on home. I will put it here. I am good. You can see, you can see the font name of Baloo Bhai, I will click here. You can see, I want to use this font. I will set it. If I want to use it, I will simply click here. I don't want the font name of the medium 51 or the normal one. I will click on the plus. And, I will put it here. I will include two ways. Either, you can click through the link or through the import. If you are doing through the import, you can put style tag in the import statement. Because, I will show you. And, I hope I am not going fast. I am just trying. And, I will take time from you. I can teach you more things. So, you can see here. I have done the import. Now, if I want to, I will comment this. And, I will write a font family. I will apply it. So, it is a little convenient to go to copy paste. And, see here, I have sent it. I have given it. I have not sent it. You can see, this font is written here. Here, I am going to write it here. And, I will cut it in this. And, I will also cut the font. I have taught you two things. You can see, you will definitely want the font. You have downloaded it. And, I am seeing it. Because, I have downloaded it. You can see here. I have found this font. Now, if I want to use the link. I will copy this link. Then, I will add the import. And, I will also add it in my head tag. I will document it in the right click format. So, it is necessary spaces. And, you can see here. I have included this font through this link. In my web page. I can include HTML through Bman. And, I want it. I can include the style tag through Bman. I will also add the font. And, you can see here. My son is intact. I have seen this. You can see a lot of fonts. I use the fonts a lot. To be honest, I have used the fonts a lot. I want to include the fonts. I want to include the fonts. I have always recommended you to include the fonts. You can include the fonts. I have included the fonts. I have included the fonts. The link and the import. You can see here. I have included the fonts. It is always recommended that you. Let me show you the link and then I am putting it in the import. You do not have to put it in both of them. You can see here. In both of them. You can see here. In both of them. You can see here. In both of them. You can also include the fonts. I have included the fonts. Now, you can see here. I will simply write here pop-ins and make pop-ins first and pop-ins you can use pop-ins for this I am using pop-ins for this but you can explore more of these I am going to show you some guarantee This was about font-since CSS and I want to tell you about some other properties One more property is font size you can change font size if I am talking about font size I can use large and medium X, model, X, model, X large but I will recommend you to tick-cell units and we will talk about more units If I do 20 pixels here you can see that font will be a bit bigger I will show you one thing if I don't add any font size I have not added any font size so by default one size is h1 one size is paragraph and this one is the default browser and I will show you how to do it I will show you h1 you can see that font is selected I will select the font size and I will select font size 32 pixels I will reset one here just in case there is no value in the font size if I write here 32 pixels is h1 and the paragraph is how much is the default font size 16 pixels now you can see 16 pixels is default font size if I want my font size to be bigger 20 pixels then I will show you 20 pixels and now you can see that you are getting the font size of 20 pixels this is the video on fonts now you can select this and through arrow keys I am using arrow keys to increase the font and I can use it now to reduce the font now you can see that I can reduce the font I have kept the arrow keys down and now you can adjust the font size I want to use 49 pixels and I want to use font weight not 90% I want to use it 60% then I want to set the color if you like this style then I will copy it I will try to understand what to do if I reload it then all styles will go because all styles are temporary but if you want to use this style then you can paste the paragraph in this style and this is the front I will also reload because I have paste the code but for now I will not use it so I hope you understand how to use font size now there is a concept of line height I will do line height 4 I have 4 lines and I will have to add content I will write another paragraph and I will write lawm45 and I wrote lawm45 or you will tell me in the comment section I will write it in 45 I will write it in 23 so you can see the line height will be here and the space is here because I will keep the line height 4 and I will write it I will write it in 1.4 or 1.8 you understand the space is this line height basically if you want to increase the line height if you want to know what is the default line height then I will write the line height and I will search the line height in the computer line height line height I don't get the line height so this line height is not a compute I will search in google I will search in google default line height default line height is about 1.0 to 1.0 if you want to change the line height then you should increase the line height if you want to increase the line height or decrease the line height and you will help the line height in increasing the spacing there is another property and I will tell you that this is not used and if I increase the line height then what is happening here this is how the line height is because it is the reason you can use this so I will not use the line I personally don't use this but this is the thing which you should know I want to tell you that you all know what you might want to do you want to capitalize the first letter so I want to know how to do it if you want to do it then you will see I will show you capitalize first letter I will write H1 I will write H2 I will write H2 I will write H2 I will zoom I will write H2 I will write capitalize I will write about F1 I have smalled F1 I will write L over K2 I will write L over K2 I will write K2 I will not say everything I will come I hope you will try I have explained text declaration if you want to underline text declaration text declaration you can see you can do text declaration it is helpful when you make navigation and you can make navigation when you hover then you will change line you can do I hope you will understand write in the comments if you understand I will tell you text declaration text declaration I will add text declaration text declaration text declaration if you want dotted you can see you will not see if you want underlining there are double inherent if I will select I will do VVS if you want dashed you can do VVS I will tell you I have done development maybe you will see change text that means you can name pay import your text the whole 10K interactive I will show you how to type this and I want to suggest it quickly. I will write t, d, and th. I will suggest it and I will write it. I want to write text decoration. This is important. Text, decoration, d, and th. And this is also suggested. Because you have taken t, d, and th. Enter and you will get the same. After that you will use the layer and do it here. If you are using it from the side, you can see that you are showing it here. Now what do you want? You can adjust the value of thickness. I know that I will do this. I have not done much of the work. I have done much. I will add it to the dotted layer. I will put it in solid. And now you can see that I have done more motifs. I will add some value. I will add some value. I think 7 pixels is more than enough. 7 pixels is way more than enough. 7 pixels is more than enough. 7 pixels is more than enough. You have to do motifs. If you want to do the text decoration, then you can use the thickness of the text. After that I want to tell you about the text and property. The text and property is the property. I know that I will do 45 pixels. You can add an indent. You can add indent. I want to show you the text and value of the text. I will do less. You can add indent. Now it is going to be used to make blogs. Text to overflow. Text to overflow is the property. Text to overflow is the property. I will comment on some properties. I want to do black. I will do blue. I want to choose text to overflow. I will do wait. I will do it. I will do it. I have done 45 pixels. I will do it. I will clip from the ellipses and clip from the ellipses. So what will happen? I will tell you the difference in the clip If I increase the width, it will be like this And let's do the same for paragraph I think it is better to understand in paragraph So here I will give class and I will lower in class I will put in a style of dot and lower Okay And I will show you the same thing I will give you a text or one of its width First of all I will give you a border of 2 pixel solid red And then I will give it a width of 45 pixels And let's see how it looks Now what will happen in this paragraph? If you have text overflow, then do ellipses Now here one more thing is important You have to overflow the hidden Which says that if you are overflowing with a box What is your element? You want scroll, you want hidden So you see I have hidden the overflow from ellipses And if I clip it, I will show you Change the value of this clip So here I have just copied it So this is the other properties I want to tell you another property And that is word break So I will do one thing, I will do it in 145 I will do it in some way And I will write word break And if I break in word break, then you can see If I don't break in word break, then what happens? Then look, the dollar is going down If I break in word break, then what will happen? Then break in word break DOL, and OR If you want your words break, then you can use this property Word break break Then there is a text line property I want to center it from the letters So I will put text line center here I will put text line center Now you see it is center If I reload it, then it will go up for sure So I will put the H2 in it And I will put text line center So here automatically I am suggesting And I am taking it to my own property Which is very important for me And if I am coding, then you can see it is about the center I hope you understood this So these were all the text properties Now here, text properties are very important Because if you want to make good websites Tell everyone about the text Then you will have to control your text So these were some text properties I will give you a link in the description Where you will learn to learn about these things And I have read all these things in this video And I will give you a lot of intuitive things So I will move the colors And tell you what colors are used to do So let's do one thing Let's make a new HTML file Because we have made a lot of mistakes Okay, let's start with the point Obviously this is not a good website Just to learn about the concept And we will make good websites Okay, let's talk about the colors today So here I will add the heading And I will add some heading I don't know if it is good So I will add some subtlety Now I will add the style I will add the style of the capital And I will write what I will do here Let's learn about colors Now I will change the color of H1 So I will say H1 I used the element selector as a format document I will red it in the color of the element selector Okay, C, O, L, O, R and red And obviously you guys did right Here the color is I want to preview the color storage Let's learn about colors You guys have seen this red color No surprises there Now I can arrange it Yes I can And you can see the color of the orange Who can use this color keyword You can see this color keyword You can see the color of the color The color keyword is in CSS And I am telling you the details I am telling you the details I have a color in my mind Like light blue I have written the light blue So I will show you how to do it You guys can see here I will write the dark yellow And you guys can see I don't know how to do it Because you guys can see here Is it red? Yes it is Is it dark grey? It is dark grey It is dark green So why not dark yellow? So what happens is What happens in CSS? There are some color keywords And I will show you the code I will show you the code You guys can see The code pen is not written I mean it is very common Common sense is that You guys can see here The colors of the colors are in CSS It is a comprehensive list So let's do this You guys can see here You can see here I thought to do this I know you guys will do this So this is the color keyword So the color is easier for us I will put a good color The color is easy for us I will turn it over here I will turn it over here I will use the color keyword here But what happens? The colors are millions of colors If you want to give a particular color I will give you a hex color code What is a hex color code? A way to represent a hex color code I will show you three ways Because it is very common To show the color I will do one thing I will write a paragraph The color can be represented in And here first I will make an ordered list I will write an OLL in the Eclist item And I will write here Color codes Okay So the color keyword And here the hex color codes I have a hex color code And then I will put it in the LI RGB Then I will put LI in RGBA And then I will put LI in HSLHU Saturation and Lightness So here you can see What is the color? If I am doing this through the keywords How do I show you? I will show you this way You can use this color If I write here I will write a hashtag And I will not choose random color I will go to the hex color code And here many colors have been added You can give a hex color code And a hex color code is generated Here it is shown And if you want to take this color I have chosen this color Wow, this color is so good I have chosen this color So I will copy this color code Okay And I will generate the exact same color Then I will write this And you can see here Here the green color is here So the hex color is one way to represent the color Which is used by the hex values Now A particular hex color RGB will be available If it is a very common color Red will be the color of the color So if you want to use any color Then you will be given the code Now you can give the code in RGB You can give the code in color Through the color keyword This red blue Or you can give it to RGB RGB A or HSL So this is the hex color code Now I will tell you how to use RGB If you want to use RGB Then you write a color And RGB And here the value of red is 0 to 2500 As you know I write 2300 to 0 to 2500 And here the value of blue is 0 to 2500 And you can make this color Now if you will hover Then you will see And you can generate any color Or RGB values are also changed So you can generate any color So this is the value of RGB Or if it is red If it is green Then this color is made If you want to make white Then 2500 to 2500 to 2500 All colors will be white If you want to make black Then you can add dark, 0, 0, 0 And the value of the color will be different So RGB is a particular color You can use it This is the way to represent the color Another way to represent the color RGB A And RGB is the same In RGB, RGB is the same It changes only one thing It is alpha And what is alpha value? It is done from 0 to 1 If I show it to 0.5 I will show you And I will do this I will show it to 0.5 You can see It is changing the value of the color And the white is the same If I show it to 0.5 Then you can see Alpha is the same Alpha is the same If I show it to 0.5 Then it is light Now you have an HSL equivalent If I tell you what is the use of the color The first thing is that the color is used The next thing is the hex color Because they make designs They use the hex color codes And when they use the hex color codes We use the exact color of the color In our design, we use the hex color codes To get the hex color codes So we will get the value We will not use it If we tell you that RGB is the color We will give you values If you tell us that RGB is the color of the color We will use it We will not use it We will make the exact color of the color If any developer has used the hex color In our website We will use the exact color codes We will use the hex color code Or the RGB values Or the RGB values We will use the HSL You know, the best solution is the case I personally don't use the HSL But the HSL is available in the use Now you guys want to know The HLHU which represents the type of color It means How much intensity is the purity And the L that determines the lightness Now you can see the HSL color If you want to make a choice I will copy the color And I will show you Personally, I am not a big fan of HSL But I will give you some colors So you have to apply this HSL And you will have to hover If you change it, you will change it in HSL If you want to change it You can also give this alpha So HSL is also available But again You should know that HSL is also available You can also give alpha value From some way But I can add HSL But again We will use the HLHU for the HLHU Because if you are making your website You have full creative control And what color you are using So this was about color If you want to add color in background Then we will use the same thing In background color And exactly the same color For example, if you want to give background color You can also give HSL You can also give this You can give color keywords You can give X-code You can give sky's limit Your choice You will say it is my choice I will use the same color If you want to make a woman You will say it is my choice You can also make a woman's choice You can use the same color Now you will use the border color And your text decoration The color you are using The border color And then there are many colors And here we will study the colors And we can use the values of the area That was about color since the HSL Now there are many things How to read the HSL Exactly how to make a particular color How to make a particular color So that will be a lot of design and design lessons You will see the things You will see the things I hope that this long video has been explained in font and colors Because many people said that videos are small So I have tried to share a long video in font and colors I want to share a long video in font and colors And I don't want to miss the videos Because it is very wrong You can access this playlist And click on the link And save this video Like this video Share this video with your friends And name both of you And prepare the next video Thank you so much for watching this video And I will see you next time Bye"
+}

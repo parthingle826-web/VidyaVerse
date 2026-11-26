@@ -1,0 +1,5297 @@
+{
+  "chunks": [
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 0.0,
+      "end": 3.5,
+      "text": " Today we will start the SIGMA web development course with this video"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 3.5,
+      "end": 7.3,
+      "text": " We will start with this video with this video with zero"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 7.3,
+      "end": 9.5,
+      "text": " and we will start a profitable web developer"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 9.5,
+      "end": 12.8,
+      "text": " This course is a modern because web development has changed over time"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 12.8,
+      "end": 14.0,
+      "text": " There are many new things"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 14.0,
+      "end": 16.3,
+      "text": " There are many things in JavaScript"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 16.3,
+      "end": 18.0,
+      "text": " which are very easy to work with"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 18.0,
+      "end": 19.8,
+      "text": " There are many technologies"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 19.8,
+      "end": 22.1,
+      "text": " which will make you work very easy"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 22.1,
+      "end": 23.6,
+      "text": " This course will be for those people"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 23.6,
+      "end": 24.8,
+      "text": " who don't know anything"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 24.8,
+      "end": 28.8,
+      "text": " You know zero once about web development"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 28.8,
+      "end": 31.8,
+      "text": " We will start with zero but we will continue to raise the bar"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 31.8,
+      "end": 34.8,
+      "text": " What we will learn is that I will tell you in a few days"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 34.8,
+      "end": 37.3,
+      "text": " web development is a very profitable thing"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 37.3,
+      "end": 40.3,
+      "text": " I have made a lot of money through web development"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 40.3,
+      "end": 44.8,
+      "text": " And my goal is that you can learn a lot of web development"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 44.8,
+      "end": 48.8,
+      "text": " Like course, you will learn notes, cheats, cheats, references"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 48.8,
+      "end": 50.8,
+      "text": " This course will be a little different"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 50.8,
+      "end": 57.3,
+      "text": " because I will learn all the technologies that I have experienced in this course"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 57.3,
+      "end": 61.3,
+      "text": " And I will make a complete course with all the web development technologies"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 61.3,
+      "end": 64.8,
+      "text": " It will be a course content, complete web development, front and back and database"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 64.8,
+      "end": 67.1,
+      "text": " which you should learn from"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 67.1,
+      "end": 69.8,
+      "text": " I will tell you in a few days what will be the course content"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 69.8,
+      "end": 71.8,
+      "text": " But you will be able to keep trust in you"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 71.8,
+      "end": 72.8,
+      "text": " I will make a full stack developer"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 72.8,
+      "end": 75.3,
+      "text": " Many projects will be made"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 75.3,
+      "end": 77.3,
+      "text": " in the course of the course and in the end"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 77.3,
+      "end": 79.1,
+      "text": " some good projects will be made"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 79.1,
+      "end": 82.8,
+      "text": " so that you can learn a lot of web development"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 82.8,
+      "end": 86.8,
+      "text": " I have learned the best way to learn a project based learning"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 86.8,
+      "end": 88.8,
+      "text": " So I will make a lot of projects for you"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 88.8,
+      "end": 91.8,
+      "text": " and if you agree, then write in the comment section"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 91.8,
+      "end": 94.8,
+      "text": " because when you comment, it gets spied on my face"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 94.8,
+      "end": 98.8,
+      "text": " So comment, I want to tell you that after finishing this course"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 98.8,
+      "end": 101.8,
+      "text": " you will be able to make an end to the start of the course"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 101.8,
+      "end": 105.8,
+      "text": " And in this course, I will also make a lot of websites"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 105.8,
+      "end": 107.8,
+      "text": " that will be very much more confident"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 107.8,
+      "end": 111.8,
+      "text": " So let's start with the first video of your own SIGMA web development course"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 111.8,
+      "end": 112.8,
+      "text": " Let's roll the intro"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 116.8,
+      "end": 118.8,
+      "text": " So guys, I have already uploaded my video in the end"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 118.8,
+      "end": 120.8,
+      "text": " And as I am doing this, you guys follow me"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 120.8,
+      "end": 122.8,
+      "text": " I have downloaded Google Chrome browser"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 122.8,
+      "end": 124.8,
+      "text": " You also download Google Chrome browser"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 124.8,
+      "end": 126.8,
+      "text": " I am not doing this, but you guys are doing exactly the same"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 126.8,
+      "end": 128.8,
+      "text": " as the beginner I am doing here"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 128.8,
+      "end": 130.8,
+      "text": " So here we will follow a gum"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 130.8,
+      "end": 132.8,
+      "text": " and as I am doing it"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 132.8,
+      "end": 135.8,
+      "text": " and with that, you will be able to follow exactly the same videos"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 135.8,
+      "end": 137.8,
+      "text": " I will go to Google soon"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 137.8,
+      "end": 139.8,
+      "text": " and I will write in the comments section"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 139.8,
+      "end": 141.8,
+      "text": " and I will also go to Google and Google"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 141.8,
+      "end": 143.8,
+      "text": " and I will also go to Google and Google"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 143.8,
+      "end": 145.8,
+      "text": " and I will also go to Google and Google"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 145.8,
+      "end": 147.8,
+      "text": " and I will write"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 147.8,
+      "end": 149.8,
+      "text": " Download VS Code"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 149.8,
+      "end": 150.8,
+      "text": " What is this VS Code?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 150.8,
+      "end": 151.8,
+      "text": "ز1S ratchet"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 151.8,
+      "end": 153.8,
+      "text": " as what is a sourcewatch editor"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 153.8,
+      "end": 155.8,
+      "text": " And if you play Windows"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 155.8,
+      "end": 158.8,
+      "text": " and what is a Mac OS"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 159.8,
+      "end": 163.8,
+      "text": " you can download VS Code for secure operating system"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 163.8,
+      "end": 166.8,
+      "text": " yes, and really to be exact"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 166.8,
+      "end": 168.72000000000003,
+      "text": " You can see, this is the first time in the 봐"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 168.72000000000003,
+      "end": 170.72000000000003,
+      "text": " I have already transferred this Windows Sisi"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 170.72000000000003,
+      "end": 172.72000000000003,
+      "text": " Where are we going?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 172.72000000000003,
+      "end": 175.72000000000003,
+      "text": " This setup is already outside"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 175.72,
+      "end": 178.76,
+      "text": " Than go and take down both computer settings here"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 178.76,
+      "end": 181.78,
+      "text": " Then click on Install"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 181.82,
+      "end": 184.18,
+      "text": " Now install the game"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 184.8,
+      "end": 187.06,
+      "text": " Before putting it apart 다시 we will switch case"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 187.88,
+      "end": 192.57999999999998,
+      "text": " Under here we will communicate in FAST Nitrate"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 193.92,
+      "end": 195.84,
+      "text": " Then I will switch on now"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 196.88,
+      "end": 197.46,
+      "text": " Okay"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 197.46,
+      "end": 201.46,
+      "text": " Next, we will do the next one."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 201.46,
+      "end": 204.46,
+      "text": " Check both the icons here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 204.46,
+      "end": 206.46,
+      "text": " Check both the icons."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 206.46,
+      "end": 208.46,
+      "text": " Check the many more."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 208.46,
+      "end": 210.46,
+      "text": " If you want to cut the desktop,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 210.46,
+      "end": 213.46,
+      "text": " then you can cut it in a desktop."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 213.46,
+      "end": 216.46,
+      "text": " You can do the next one."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 216.46,
+      "end": 218.46,
+      "text": " If you want to install it,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 218.46,
+      "end": 221.46,
+      "text": " then it will be too fast."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 221.46,
+      "end": 224.46,
+      "text": " But if you want to install it,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 224.46,
+      "end": 227.46,
+      "text": " then it will be too slow."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 227.46,
+      "end": 231.46,
+      "text": " I will recommend you to subscribe to my channel."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 231.46,
+      "end": 235.46,
+      "text": " Because I want to follow the videos."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 235.46,
+      "end": 238.46,
+      "text": " If you want to follow this video,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 238.46,
+      "end": 241.46,
+      "text": " then you should follow this video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 241.46,
+      "end": 244.46,
+      "text": " We have downloaded the VSC."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 244.46,
+      "end": 246.46,
+      "text": " I have opened the VSC."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 246.46,
+      "end": 248.46,
+      "text": " Don't be scared."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 248.46,
+      "end": 251.46,
+      "text": " If you are already coming,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 251.46,
+      "end": 254.46,
+      "text": " we are taking beginner and beginner."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 254.46,
+      "end": 257.46000000000004,
+      "text": " But we will raise the bar like anything in the upcoming video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 257.46000000000004,
+      "end": 259.46000000000004,
+      "text": " So stay tuned."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 259.46000000000004,
+      "end": 262.46000000000004,
+      "text": " I will request you to tell me in the comment section"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 262.46000000000004,
+      "end": 265.46000000000004,
+      "text": " whether you are a beginner or advanced."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 265.46000000000004,
+      "end": 267.46000000000004,
+      "text": " Or you are an intermediate user."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 267.46000000000004,
+      "end": 269.46000000000004,
+      "text": " Tell me in the comment section where you are going to be."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 269.46000000000004,
+      "end": 271.46000000000004,
+      "text": " Beginner, advanced, intermediate."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 271.46000000000004,
+      "end": 273.46000000000004,
+      "text": " Now, let us know in the comments."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 273.46000000000004,
+      "end": 275.46000000000004,
+      "text": " What is the VSC code here?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 275.46000000000004,
+      "end": 277.46000000000004,
+      "text": " I have downloaded the Q and D."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 277.46000000000004,
+      "end": 279.46000000000004,
+      "text": " If you don't know the beginner,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 279.46,
+      "end": 282.46,
+      "text": " then you can edit the code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 282.46,
+      "end": 285.46,
+      "text": " You can also edit the code in the node pad."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 285.46,
+      "end": 288.46,
+      "text": " So, yes, you can also edit the code in the node pad."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 288.46,
+      "end": 290.46,
+      "text": " Yes, I am not doing it in the locality."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 290.46,
+      "end": 292.46,
+      "text": " I will set it here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 292.46,
+      "end": 294.46,
+      "text": " Let me show you what is in it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 294.46,
+      "end": 297.46,
+      "text": " It is made a little different from the node pad."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 297.46,
+      "end": 299.46,
+      "text": " Now, let us set it quickly."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 299.46,
+      "end": 302.46,
+      "text": " I will not use the color theme."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 302.46,
+      "end": 305.46,
+      "text": " In fact, I will do dark modern theme."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 305.46,
+      "end": 307.46,
+      "text": " I have done this section."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 307.46,
+      "end": 310.46,
+      "text": " Next section, next section."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 310.46,
+      "end": 312.46,
+      "text": " You can also turn this welcome to the node pad."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 312.46,
+      "end": 315.46,
+      "text": " But, I am telling you some tips."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 315.46,
+      "end": 318.46,
+      "text": " This is the VSC code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 318.46,
+      "end": 320.46,
+      "text": " It is already started."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 320.46,
+      "end": 322.46,
+      "text": " You can see the screen of this VSC code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 322.46,
+      "end": 324.46,
+      "text": " You can make new files or folders."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 324.46,
+      "end": 326.46,
+      "text": " But, I will recommend you to turn it on."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 326.46,
+      "end": 328.46,
+      "text": " Yes, you can turn it on."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 328.46,
+      "end": 331.46,
+      "text": " I am going to make a new folder."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 331.46,
+      "end": 333.46,
+      "text": " I am going to name it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 333.46,
+      "end": 335.46,
+      "text": " You guessed it right."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 335.46,
+      "end": 338.46,
+      "text": " I will do everything in this course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 338.46,
+      "end": 340.46,
+      "text": " I will do everything."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 340.46,
+      "end": 342.46,
+      "text": " I mean, I will do everything from the course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 342.46,
+      "end": 344.46,
+      "text": " I will do nothing more."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 344.46,
+      "end": 346.46,
+      "text": " If you click on the right click on the window."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 346.46,
+      "end": 350.46,
+      "text": " You can see that the option is called Open with Code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 350.46,
+      "end": 352.46,
+      "text": " This option is called Open with Code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 352.46,
+      "end": 357.46,
+      "text": " You can select this particular folder in VSC code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 357.46,
+      "end": 360.46,
+      "text": " Now, what you will do here?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 360.46,
+      "end": 362.46,
+      "text": " You will select this file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 362.46,
+      "end": 364.46,
+      "text": " You can click on this file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 364.46,
+      "end": 366.46,
+      "text": " And, this folder is open."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 366.46,
+      "end": 368.46,
+      "text": " I mean, you can click on the plus button."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 368.46,
+      "end": 369.46,
+      "text": " I will make a new file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 369.46,
+      "end": 371.46,
+      "text": " I have written here index.html."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 371.46,
+      "end": 373.46,
+      "text": " Now, I will write it down."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 373.46,
+      "end": 375.46,
+      "text": " I am going to write it down."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 375.46,
+      "end": 378.46,
+      "text": " And, what I will do here?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 378.46,
+      "end": 379.46,
+      "text": " I will write here,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 379.46,
+      "end": 383.46,
+      "text": " I am your first HTML file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 383.46,
+      "end": 385.46,
+      "text": " I have written here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 385.46,
+      "end": 387.46,
+      "text": " You can see the window."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 387.46,
+      "end": 390.46,
+      "text": " This window means that you don't save this file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 390.46,
+      "end": 392.46,
+      "text": " Save it if you want to save it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 393.46,
+      "end": 397.46,
+      "text": " I will recommend you to go to the file and not use auto save option."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 397.46,
+      "end": 400.46,
+      "text": " As you type, you won't see the window."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 400.46,
+      "end": 403.46,
+      "text": " Your file will be instantly saved."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 403.46,
+      "end": 405.46,
+      "text": " And, I will also recommend this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 405.46,
+      "end": 406.46,
+      "text": " We will not use control S."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 406.46,
+      "end": 410.46,
+      "text": " If you want to save it from control S, you can disable this option."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 410.46,
+      "end": 412.46,
+      "text": " I will do one more thing."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 412.46,
+      "end": 414.46,
+      "text": " You click on the settings."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 414.46,
+      "end": 417.46,
+      "text": " And, search for mouse."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 417.46,
+      "end": 420.46,
+      "text": " Now, you can see the editor mouse wheels."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 420.46,
+      "end": 421.46,
+      "text": " Check it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 421.46,
+      "end": 423.46,
+      "text": " What will I tell you to check it?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 423.46,
+      "end": 425.46,
+      "text": " Just check it and close the settings."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 425.46,
+      "end": 428.46,
+      "text": " Now, you have to be sure, why is the VS code?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 428.46,
+      "end": 430.46,
+      "text": " Why is this?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 430.46,
+      "end": 431.46,
+      "text": " What is the news?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 431.46,
+      "end": 432.46,
+      "text": " But, you don't have to see it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 432.46,
+      "end": 436.46,
+      "text": " Now, you can just scroll from this way."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 436.46,
+      "end": 437.46,
+      "text": " So, what happens?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 437.46,
+      "end": 439.46,
+      "text": " Your font size changes."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 439.46,
+      "end": 441.46,
+      "text": " Now, I will show you a magic."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 441.46,
+      "end": 443.46,
+      "text": " A magic is very simple logic."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 443.46,
+      "end": 448.46,
+      "text": " You can see the file is in the folder of the web development course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 448.46,
+      "end": 451.46,
+      "text": " This file is in index.html."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 451.46,
+      "end": 453.46,
+      "text": " Which is very natural."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 453.46,
+      "end": 456.46,
+      "text": " Because, I have opened this folder in VS code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 456.46,
+      "end": 458.46,
+      "text": " I have opened this folder in VS code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 458.46,
+      "end": 460.46,
+      "text": " This file is also in the file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 460.46,
+      "end": 461.46,
+      "text": " I will make another file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 461.46,
+      "end": 463.46,
+      "text": " I know that this is the file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 463.46,
+      "end": 464.46,
+      "text": " Let me make this file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 464.46,
+      "end": 465.46,
+      "text": " This is this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 465.46,
+      "end": 466.46,
+      "text": " So, what will happen?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 466.46,
+      "end": 467.46,
+      "text": " You can see the file is in the file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 467.46,
+      "end": 468.46,
+      "text": " So, this folder."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 468.46,
+      "end": 471.46,
+      "text": " And, these VS codes are going in sync."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 471.46,
+      "end": 473.46,
+      "text": " Open this file from here and open the node pad."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 473.46,
+      "end": 475.46,
+      "text": " And, I will show you this node pad."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 475.46,
+      "end": 476.46,
+      "text": " This file is open."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 476.46,
+      "end": 477.46,
+      "text": " So, I can do that too."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 477.46,
+      "end": 478.46,
+      "text": " That too is my idea."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 478.46,
+      "end": 480.46,
+      "text": " But, I will not use the node pad."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 480.46,
+      "end": 483.46,
+      "text": " Because, in VS code, there are some such things that do not give me the node pad."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 483.46,
+      "end": 486.46,
+      "text": " And, I want that I want that features to be found."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 486.46,
+      "end": 488.46,
+      "text": " I don't want to overrun you guys."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 488.46,
+      "end": 490.46,
+      "text": " But, I will show you that, in VS code,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 490.46,
+      "end": 493.46,
+      "text": " what is the node pad that you don't get?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 493.46,
+      "end": 495.46,
+      "text": " If I write you, I will write HTML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 495.46,
+      "end": 496.46,
+      "text": " I will enter this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 496.46,
+      "end": 499.46,
+      "text": " This is automatically opened closing tag."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 499.46,
+      "end": 501.46,
+      "text": " If I write here, I will get the explanation."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 501.46,
+      "end": 503.46,
+      "text": " So, I will click on the template of a boiler."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 503.46,
+      "end": 504.46,
+      "text": " I will click on this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 504.46,
+      "end": 506.46,
+      "text": " So, this is the HTML basic code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 506.46,
+      "end": 508.46,
+      "text": " And, I will do it again."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 508.46,
+      "end": 510.46,
+      "text": " You guys can do it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 510.46,
+      "end": 513.46,
+      "text": " But, I want to tell you that,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 513.46,
+      "end": 515.46,
+      "text": " this is the way we get the VS code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 515.46,
+      "end": 517.46,
+      "text": " We have used the node pad."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 517.46,
+      "end": 519.46,
+      "text": " And, this is the feeling."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 519.46,
+      "end": 520.46,
+      "text": " This is the feeling."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 520.46,
+      "end": 522.46,
+      "text": " This is the feeling of the developer."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 522.46,
+      "end": 523.46,
+      "text": " This is the feeling of the hacker."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 523.46,
+      "end": 524.46,
+      "text": " This is the feeling too."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 524.46,
+      "end": 526.46,
+      "text": " But, it will come with the convenience to coding."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 526.46,
+      "end": 529.46,
+      "text": " Now, I want to comment on Mac and Linux users,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 529.46,
+      "end": 532.46,
+      "text": " exactly similar to you guys."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 532.46,
+      "end": 533.46,
+      "text": " I am using Windows."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 533.46,
+      "end": 534.46,
+      "text": " I have Windows Laptop."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 534.46,
+      "end": 536.46,
+      "text": " I cannot use it on three laptops."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 536.46,
+      "end": 538.46,
+      "text": " Linux Mac and Windows 3 can be used on one."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 538.46,
+      "end": 541.46,
+      "text": " So, you will be able to use it on the same thing."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 541.46,
+      "end": 544.46,
+      "text": " In fact, I want to say that it is similar."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 544.46,
+      "end": 545.46,
+      "text": " It is exactly the same."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 545.46,
+      "end": 546.46,
+      "text": " It is very similar."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 546.46,
+      "end": 548.46,
+      "text": " So, you guys will follow along."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 548.46,
+      "end": 549.46,
+      "text": " You will be able to do it very easily."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 549.46,
+      "end": 550.46,
+      "text": " Don't worry."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 550.46,
+      "end": 552.46,
+      "text": " I will tell you about some extensions."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 552.46,
+      "end": 554.46,
+      "text": " You will enjoy it a little while."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 554.46,
+      "end": 556.46,
+      "text": " It will also be used on extensions."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 556.46,
+      "end": 557.46,
+      "text": " It will also be fun."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 557.46,
+      "end": 559.46,
+      "text": " What is the thing you have commented on?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 559.46,
+      "end": 560.46,
+      "text": " I will say it in a short while."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 560.46,
+      "end": 562.46,
+      "text": " And, this is criminally underrated."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 562.46,
+      "end": 564.46,
+      "text": " You will be able to enjoy the content of this method."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 564.46,
+      "end": 566.46,
+      "text": " I will tell you first."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 566.46,
+      "end": 569.46,
+      "text": " You will likely fail to write a comment."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 569.46,
+      "end": 571.46,
+      "text": " We have a lot of options on VS code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 571.46,
+      "end": 573.46,
+      "text": " It is not necessary to tell all these options."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 573.46,
+      "end": 575.46,
+      "text": " As we will be able to do it in the course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 575.46,
+      "end": 578.46,
+      "text": " The feature in which we will be able to use."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 578.46,
+      "end": 581.46,
+      "text": " In the course, we will be able to use all these options."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 581.46,
+      "end": 582.46,
+      "text": " You will be able to use them."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 582.46,
+      "end": 584.46,
+      "text": " I will use it now"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 584.46,
+      "end": 588.46,
+      "text": " I will toggle screen cast mode"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 588.46,
+      "end": 590.46,
+      "text": " I will not do it"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 590.46,
+      "end": 592.46,
+      "text": " I will click it"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 592.46,
+      "end": 594.46,
+      "text": " I will type something"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 594.46,
+      "end": 596.46,
+      "text": " I will click the caps lock"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 596.46,
+      "end": 598.46,
+      "text": " I will know what button is the key"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 598.46,
+      "end": 600.46,
+      "text": " I will not recommend this"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 600.46,
+      "end": 604.46,
+      "text": " I will show you screen cast mode"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 604.46,
+      "end": 608.46,
+      "text": " I will change the settings"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 608.46,
+      "end": 610.46,
+      "text": " I will want to change the movie"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 610.46,
+      "end": 612.46,
+      "text": " There is aしました"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 612.46,
+      "end": 614.46,
+      "text": " click the screen cast mode"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 614.46,
+      "end": 616.46,
+      "text": " I will show the utility"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 618.46,
+      "end": 620.46,
+      "text": " Sset option on screen"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 620.46,
+      "end": 622.46,
+      "text": " I will enter up"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 622.46,
+      "end": 632.46,
+      "text": " Set host"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 632.46,
+      "end": 634.46,
+      "text": " check to see what is the option"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 634.46,
+      "end": 635.5,
+      "text": " On simple screen"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 635.5,
+      "end": 637.48,
+      "text": " settings"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 637.48,
+      "end": 641.48,
+      "text": " I will do this text file and I will do the settings tab."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 641.48,
+      "end": 645.48,
+      "text": " For the tabs, you can see the tabs in Chrome."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 645.48,
+      "end": 647.48,
+      "text": " I hope you have understood what is there."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 647.48,
+      "end": 651.48,
+      "text": " I will tell you about the list of the tabs."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 651.48,
+      "end": 653.48,
+      "text": " I will tell you exactly what is there."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 653.48,
+      "end": 655.48,
+      "text": " You can also do the same thing in the VSCode."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 655.48,
+      "end": 659.48,
+      "text": " If you are doing the VSCode as I am recording the video,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 659.48,
+      "end": 663.48,
+      "text": " I will do the control plus and the number of tabs."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 663.48,
+      "end": 665.48,
+      "text": " I am doing zoom in."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 665.48,
+      "end": 667.48,
+      "text": " I am doing zoom because I am recording videos."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 667.48,
+      "end": 669.48,
+      "text": " I want you to see the video from the side."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 669.48,
+      "end": 673.48,
+      "text": " But when I am doing my coding, I do not zoom in."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 673.48,
+      "end": 675.48,
+      "text": " You have to keep your mind in mind."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 675.48,
+      "end": 677.48,
+      "text": " This is related to VSCode."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 677.48,
+      "end": 681.48,
+      "text": " I want to tell you how do you work on websites."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 681.48,
+      "end": 685.48,
+      "text": " Basically, you work on 3 types of people."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 685.48,
+      "end": 687.48,
+      "text": " Imagine 3 people."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 687.48,
+      "end": 689.48,
+      "text": " 1 is client, 1 is server."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 689.48,
+      "end": 691.48,
+      "text": " Who is client?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 691.48,
+      "end": 693.48,
+      "text": " Who is server?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 693.48,
+      "end": 695.48,
+      "text": " Who is browser?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 695.48,
+      "end": 697.48,
+      "text": " Who is the person who is called Babu?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 697.48,
+      "end": 699.48,
+      "text": " Who is browser?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 699.48,
+      "end": 701.48,
+      "text": " Who is client?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 701.48,
+      "end": 703.48,
+      "text": " Who is client?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 703.48,
+      "end": 705.48,
+      "text": " Who is client?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 705.48,
+      "end": 707.48,
+      "text": " You are the one who uses the browser."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 707.48,
+      "end": 709.48,
+      "text": " Who is this?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 709.48,
+      "end": 711.48,
+      "text": " Hello, Chrome."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 711.48,
+      "end": 713.48,
+      "text": " I will tell you the same thing."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 713.48,
+      "end": 715.48,
+      "text": " I will write code with Harry."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 715.48,
+      "end": 717.48,
+      "text": " I will tell you the same thing."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 717.48,
+      "end": 723.48,
+      "text": "rite verified"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 725.48,
+      "end": 726.6800000000001,
+      "text": " I will write implants"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 726.6800000000001,
+      "end": 730.86,
+      "text": " Youtube.com"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 730.86,
+      "end": 733.34,
+      "text": " email"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 733.34,
+      "end": 735.82,
+      "text": " I want to see,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 735.82,
+      "end": 738.52,
+      "text": " but that is a log."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 738.52,
+      "end": 742.62,
+      "text": "oms"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 742.62,
+      "end": 744.12,
+      "text": " Here I will enter the YouTube.com"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 774.12,
+      "end": 778.12,
+      "text": " I will help you with the server"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 778.12,
+      "end": 782.12,
+      "text": " Who is managing the server?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 782.12,
+      "end": 784.12,
+      "text": " You are doing the server management"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 784.12,
+      "end": 786.12,
+      "text": " You are doing the server management"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 786.12,
+      "end": 788.12,
+      "text": " And the code is written inside the server"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 788.12,
+      "end": 791.12,
+      "text": " Which sends me the code"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 791.12,
+      "end": 793.12,
+      "text": " When I write the YouTube code,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 793.12,
+      "end": 794.12,
+      "text": " I will write this code"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 794.12,
+      "end": 796.12,
+      "text": " How to convert this code into a browser?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 796.12,
+      "end": 798.12,
+      "text": " I have to show it in a way"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 798.12,
+      "end": 799.12,
+      "text": " It is a browser"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 799.12,
+      "end": 801.12,
+      "text": " So, the client is saying something like this"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 801.12,
+      "end": 803.12,
+      "text": " I will give you the word"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 803.12,
+      "end": 805.12,
+      "text": " It is called browser"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 805.12,
+      "end": 807.12,
+      "text": " You should give the word to the user"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 807.12,
+      "end": 809.12,
+      "text": " I will ask you to send it to the user"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 809.12,
+      "end": 811.12,
+      "text": " Then it is called browser"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 811.12,
+      "end": 813.12,
+      "text": " I will give the server to the request"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 813.12,
+      "end": 815.12,
+      "text": " I will give the word to the user"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 815.12,
+      "end": 817.12,
+      "text": " I will give the server here"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 817.12,
+      "end": 819.12,
+      "text": " Or not to say"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 819.12,
+      "end": 821.12,
+      "text": " Or to say that the server is not there"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 821.12,
+      "end": 823.12,
+      "text": " Whatever is the response"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 823.12,
+      "end": 825.12,
+      "text": " The response should be 200"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 825.12,
+      "end": 826.12,
+      "text": " 200"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 826.12,
+      "end": 828.12,
+      "text": " The response"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 828.12,
+      "end": 832.12,
+      "text": " The browser is coming back to the client"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 832.12,
+      "end": 834.12,
+      "text": " And it is the same"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 834.12,
+      "end": 836.12,
+      "text": " I hope you are clear"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 836.12,
+      "end": 840.12,
+      "text": " So, the client is coming back to the server"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 840.12,
+      "end": 842.12,
+      "text": " This is the way it goes"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 842.12,
+      "end": 844.12,
+      "text": " I will tell you a little more about it"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 844.12,
+      "end": 846.12,
+      "text": " When you write google.com"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 846.12,
+      "end": 848.12,
+      "text": " There is no website"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 848.12,
+      "end": 850.12,
+      "text": " So, the client says,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 850.12,
+      "end": 852.12,
+      "text": " Give me google.com"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 852.12,
+      "end": 854.12,
+      "text": " It is called browser"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 854.12,
+      "end": 856.12,
+      "text": " You should give Google.com"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 856.12,
+      "end": 858.12,
+      "text": " And you will give Google .com"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 858.12,
+      "end": 860.12,
+      "text": " You will give Google.com"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 860.12,
+      "end": 862.12,
+      "text": " Now, Google.com"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 862.12,
+      "end": 864.12,
+      "text": " The server is all images"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 864.12,
+      "end": 865.12,
+      "text": " Videos"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 865.12,
+      "end": 866.12,
+      "text": " All the things are sold"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 866.12,
+      "end": 868.12,
+      "text": " These icons are sold"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 868.12,
+      "end": 870.12,
+      "text": " This icon's URL is also written in this code"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 870.12,
+      "end": 872.12,
+      "text": " And it is also the browser"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 872.12,
+      "end": 874.12,
+      "text": " It is also the work of the user"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 874.12,
+      "end": 876.12,
+      "text": " So, the server is sold"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 876.12,
+      "end": 878.12,
+      "text": " Is a bundle"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 878.12,
+      "end": 880.12,
+      "text": " And pass this bundle"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 880.12,
+      "end": 882.12,
+      "text": " To show it like this"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 882.12,
+      "end": 883.12,
+      "text": " It is a browser work"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 883.12,
+      "end": 885.12,
+      "text": " Now, the user will do the interaction"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 885.12,
+      "end": 887.12,
+      "text": " With the browser, the user will get the request"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 887.12,
+      "end": 889.12,
+      "text": " If I will do it rightly"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 889.12,
+      "end": 891.12,
+      "text": " And then I will go to the network"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 891.12,
+      "end": 893.12,
+      "text": " And here I will write,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 893.12,
+      "end": 895.12,
+      "text": " I will write,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 895.12,
+      "end": 897.12,
+      "text": " So, all the requests have sent images"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 897.12,
+      "end": 899.12,
+      "text": " And also all the requests have sent"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 899.12,
+      "end": 901.12,
+      "text": " So, you will interact with them"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 901.12,
+      "end": 903.12,
+      "text": " And you will have to send the request"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 903.12,
+      "end": 905.12,
+      "text": " So, you will have to send the browser"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 905.12,
+      "end": 907.12,
+      "text": " And you will have to send it to a restaurant"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 907.12,
+      "end": 909.12,
+      "text": " You have ordered the request"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 909.12,
+      "end": 911.12,
+      "text": " You have ordered the order"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 911.12,
+      "end": 913.12,
+      "text": " You have taken a waiter"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 913.12,
+      "end": 915.12,
+      "text": " You have sent it in order"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 915.12,
+      "end": 917.12,
+      "text": " You can understand the server"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 917.12,
+      "end": 919.12,
+      "text": " And finally, the order has given"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 919.12,
+      "end": 921.12,
+      "text": " So, what did the waiter do?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 921.12,
+      "end": 923.12,
+      "text": " The waiter is doing the work of the browser"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 923.12,
+      "end": 927.12,
+      "text": " The waiter has given you the order"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 927.12,
+      "end": 929.12,
+      "text": " It can be that the order is not available in the kitchen"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 929.12,
+      "end": 931.12,
+      "text": " It is very less than that"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 931.12,
+      "end": 932.12,
+      "text": " You are ordering something"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 932.12,
+      "end": 933.12,
+      "text": " And you can't get it"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 933.12,
+      "end": 934.12,
+      "text": " But sometimes it happens"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 934.12,
+      "end": 935.12,
+      "text": " Sometimes it happens here"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 935.12,
+      "end": 936.12,
+      "text": " Sometimes it happens"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 936.12,
+      "end": 937.12,
+      "text": " You get the error"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 937.12,
+      "end": 938.12,
+      "text": " 4.04 error"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 938.12,
+      "end": 939.12,
+      "text": " Or 5.100 error"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 939.12,
+      "end": 941.12,
+      "text": " The server is not working"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 941.12,
+      "end": 943.12,
+      "text": " So, whenever you get the error"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 943.12,
+      "end": 945.12,
+      "text": " You will be told"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 945.12,
+      "end": 947.12,
+      "text": " But ideally, 200"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 947.12,
+      "end": 949.12,
+      "text": " Or, okay response"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 949.12,
+      "end": 951.12,
+      "text": " And you get the same error"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 951.12,
+      "end": 953.12,
+      "text": " So, you can understand the restaurant"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 953.12,
+      "end": 955.12,
+      "text": " When you write google.com slash mail"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 955.12,
+      "end": 957.12,
+      "text": " If you write google.com slash mail"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 957.12,
+      "end": 959.12,
+      "text": " And if you write code with any"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 959.12,
+      "end": 961.12,
+      "text": " Com slash contact"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 961.12,
+      "end": 963.12,
+      "text": " Then you will be able to see the error"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 963.12,
+      "end": 965.12,
+      "text": " Or the phone is not available"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 965.12,
+      "end": 967.12,
+      "text": " Or the server is not available"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 967.12,
+      "end": 969.12,
+      "text": " So, if you send the server"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 969.12,
+      "end": 971.12,
+      "text": " And then the client because you are smart"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 971.12,
+      "end": 988.12,
+      "text": " This case says"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 988.12,
+      "end": 991.6,
+      "text": " So, you will carry this"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 991.6,
+      "end": 995.6,
+      "text": " So, what is the backend of the backend?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 995.6,
+      "end": 998.6,
+      "text": " The backend is that how the server requests are processed?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 998.6,
+      "end": 1003.6,
+      "text": " If you have a blog, there are a lot of data inside the blog."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1003.6,
+      "end": 1005.6,
+      "text": " So, what will you do?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1005.6,
+      "end": 1009.6,
+      "text": " You will store all the webpages here, or you will generate it dynamically."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1009.6,
+      "end": 1012.6,
+      "text": " You will generate it dynamically."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1012.6,
+      "end": 1014.6,
+      "text": " I will take Google's example."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1014.6,
+      "end": 1019.6,
+      "text": " If I search for a header, you can see here that the header of Google is this link."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1019.6,
+      "end": 1021.6,
+      "text": " This format doesn't change at all."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1021.6,
+      "end": 1026.6,
+      "text": " If I click here, I have written Shubham."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1026.6,
+      "end": 1028.6,
+      "text": " So, I will write Shubham."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1028.6,
+      "end": 1035.6,
+      "text": " When I wrote a very similar content on the server, what is Google's server?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1035.6,
+      "end": 1043.6,
+      "text": " The backend process is processed in this way that the HTML corresponding query can be sent."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1043.6,
+      "end": 1047.6,
+      "text": " When I write Shubham, I write this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1047.6,
+      "end": 1051.6,
+      "text": " So, this is the process of generating this thing."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1051.6,
+      "end": 1053.6,
+      "text": " The backend is being processed through this system."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1053.6,
+      "end": 1055.6,
+      "text": " Now, this backend can be joined."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1055.6,
+      "end": 1057.6,
+      "text": " This backend can be flashed."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1057.6,
+      "end": 1059.6,
+      "text": " This backend can be nodeJS."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1059.6,
+      "end": 1061.6,
+      "text": " This backend can be PHP."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1061.6,
+      "end": 1063.6,
+      "text": " This backend can be Ruby on Rails."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1063.6,
+      "end": 1066.6,
+      "text": " And the database inside the backend is used to be used."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1066.6,
+      "end": 1068.6,
+      "text": " The backend code doesn't show the client."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1068.6,
+      "end": 1070.6,
+      "text": " This is the front-end code that sends the server."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1070.6,
+      "end": 1072.6,
+      "text": " How did the code become?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1072.6,
+      "end": 1074.6,
+      "text": " We don't know."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1074.6,
+      "end": 1076.6,
+      "text": " If you are confused, you can also confuse."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1076.6,
+      "end": 1078.6,
+      "text": " You will understand all these things."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1078.6,
+      "end": 1080.6,
+      "text": " We will come to the backend."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1080.6,
+      "end": 1083.6,
+      "text": " Now, we understand how the front-end works."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1083.6,
+      "end": 1087.6,
+      "text": " The front-end is made from 3 languages."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1087.6,
+      "end": 1089.6,
+      "text": " HTML, CSS and JavaScript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1089.6,
+      "end": 1091.6,
+      "text": " These are 3 languages."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1091.6,
+      "end": 1094.6,
+      "text": " If you are making a website,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1094.6,
+      "end": 1097.6,
+      "text": " every website has HTML, CSS and JavaScript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1097.6,
+      "end": 1100.6,
+      "text": " If you are using only HTML,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1100.6,
+      "end": 1103.6,
+      "text": " it becomes a very basic, skeleton website."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1103.6,
+      "end": 1106.6,
+      "text": " Now, CSS, when you use it, you can style it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1106.6,
+      "end": 1109.6,
+      "text": " If you are using it on a button, you can see the changes in CSS."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1109.6,
+      "end": 1112.6,
+      "text": " Along with that, this button is red."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1112.6,
+      "end": 1114.6,
+      "text": " This button is made from curvy."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1114.6,
+      "end": 1116.6,
+      "text": " This is from CSS."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1116.6,
+      "end": 1118.6,
+      "text": " You can see edges."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1118.6,
+      "end": 1120.6,
+      "text": " This is from CSS."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1120.6,
+      "end": 1122.6,
+      "text": " CSS is working."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1122.6,
+      "end": 1123.6,
+      "text": " We are using a style."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1123.6,
+      "end": 1125.6,
+      "text": " What color of this button?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1125.6,
+      "end": 1127.6,
+      "text": " What will happen?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1127.6,
+      "end": 1129.6,
+      "text": " CSS is working."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1129.6,
+      "end": 1131.6,
+      "text": " It is a beauty."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1131.6,
+      "end": 1133.6,
+      "text": " HTML is made."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1133.6,
+      "end": 1135.6,
+      "text": " HTML is made from a body."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1135.6,
+      "end": 1137.6,
+      "text": " Some people understand that this is a standard."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1137.6,
+      "end": 1140.6,
+      "text": " If you are using any website, you will be able to make it on HTML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1140.6,
+      "end": 1143.6,
+      "text": " So that you can parse it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1143.6,
+      "end": 1146.6,
+      "text": " It is a standard for parsing HTML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1146.6,
+      "end": 1149.6,
+      "text": " And HTML is a skeleton."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1149.6,
+      "end": 1151.6,
+      "text": " This is a standard."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1151.6,
+      "end": 1154.6,
+      "text": " This is a standard for HTML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1154.6,
+      "end": 1156.6,
+      "text": " It is a standard."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1156.6,
+      "end": 1159.6,
+      "text": " So that everyone is making same pages."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1159.6,
+      "end": 1162.6,
+      "text": " And if they are making some browser, you have to parse the same language."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1162.6,
+      "end": 1166.6,
+      "text": " If you learn HTML and HTML correctly, then you are good to go for web development."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1166.6,
+      "end": 1169.6,
+      "text": " Now, HTML becomes something directly."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1169.6,
+      "end": 1172.6,
+      "text": " Like I am using HTML code."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1172.6,
+      "end": 1175.6,
+      "text": " So I am using HTML code from this way."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1175.6,
+      "end": 1178.6,
+      "text": " I am using the image of the excel mission mark mark."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1178.6,
+      "end": 1180.6,
+      "text": " You can use it as it is."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1180.6,
+      "end": 1182.6,
+      "text": " I am using HTML code from this way."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1182.6,
+      "end": 1184.6,
+      "text": " I am using HTML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1184.6,
+      "end": 1188.6,
+      "text": " And I can open this HTML file directly."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1188.6,
+      "end": 1190.6,
+      "text": " And I will open this HTML file directly."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1190.6,
+      "end": 1194.6,
+      "text": " You can see it will open from this way."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1194.6,
+      "end": 1196.6,
+      "text": " I can open it directly."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1196.6,
+      "end": 1198.6,
+      "text": " I have double-clicked it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1198.6,
+      "end": 1200.6,
+      "text": " And it is open."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1200.6,
+      "end": 1202.6,
+      "text": " You can see it is made from this way."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1202.6,
+      "end": 1204.6,
+      "text": " But, this is not styled."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1204.6,
+      "end": 1206.6,
+      "text": " This HTML file is very basic."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1206.6,
+      "end": 1208.6,
+      "text": " Now, HTML can run directly videos from this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1208.6,
+      "end": 1210.6,
+      "text": " I will show you the videos you can run."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1210.6,
+      "end": 1214.6,
+      "text": " I will show you the HTML file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1214.6,
+      "end": 1216.6,
+      "text": " I will show you the videos in real time."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1216.6,
+      "end": 1218.6,
+      "text": " So, in this table, there is a video tag."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1218.6,
+      "end": 1221.6,
+      "text": " If the video will enter, then the video will play in the SRC."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1221.6,
+      "end": 1224.6,
+      "text": " Like I will add video 1.10 before."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1224.6,
+      "end": 1226.6,
+      "text": " You can see the video is automatically shown."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1226.6,
+      "end": 1228.6,
+      "text": " I will use this video 1.10 before."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1228.6,
+      "end": 1230.6,
+      "text": " This is the file."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1230.6,
+      "end": 1232.6,
+      "text": " You can see that I will reload it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1232.6,
+      "end": 1235.6,
+      "text": " I can play it automatically here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1235.6,
+      "end": 1237.6,
+      "text": " I will have to click on the control button."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1237.6,
+      "end": 1239.6,
+      "text": " And I will refresh it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1239.6,
+      "end": 1241.6,
+      "text": " I will play it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1241.6,
+      "end": 1243.6,
+      "text": " I will play it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1243.6,
+      "end": 1245.6,
+      "text": " This is the magic."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1245.6,
+      "end": 1247.6,
+      "text": " To avoid this, people need a lot of help."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1247.6,
+      "end": 1249.6,
+      "text": " If you want to cache it,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1249.6,
+      "end": 1251.6,
+      "text": " 1.303."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1251.6,
+      "end": 1253.6,
+      "text": " And, final."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1253.6,
+      "end": 1255.6,
+      "text": " Now, if I add video 2.mp4 here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1255.6,
+      "end": 1257.6,
+      "text": " I added video 1."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1257.6,
+      "end": 1259.6,
+      "text": " I have 2 more videos."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1259.6,
+      "end": 1261.6,
+      "text": " I have some more videos."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1261.6,
+      "end": 1263.6,
+      "text": " If I add it here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1263.6,
+      "end": 1265.6,
+      "text": " Then, I will refer them."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1265.6,
+      "end": 1267.6,
+      "text": " I will show you 2 videos."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1267.6,
+      "end": 1269.6,
+      "text": " I will show you 2 videos."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1269.6,
+      "end": 1271.6,
+      "text": " What you have done is, I have put the bench sticks."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1271.6,
+      "end": 1275.6,
+      "text": " And, you can see the people who have done it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1275.6,
+      "end": 1277.6,
+      "text": " What do you have done?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1277.6,
+      "end": 1281.6,
+      "text": " I will do the video 3."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1281.6,
+      "end": 1283.6,
+      "text": " I will do the video 3."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1283.6,
+      "end": 1285.6,
+      "text": " I will download the third video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1285.6,
+      "end": 1287.6,
+      "text": " I will do the video 3.mp4."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1287.6,
+      "end": 1289.6,
+      "text": " And, you can play it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1289.6,
+      "end": 1291.6,
+      "text": " I will play it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1291.6,
+      "end": 1293.6,
+      "text": " I have played the video 3.mp4."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1293.6,
+      "end": 1295.6,
+      "text": " I have played it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1295.6,
+      "end": 1297.6,
+      "text": " I will close it and play it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1297.6,
+      "end": 1299.6,
+      "text": " I can play the video 4."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1299.6,
+      "end": 1301.6,
+      "text": " And, I have 4 DJs."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1301.6,
+      "end": 1303.6,
+      "text": " I have DJs."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1303.6,
+      "end": 1305.6,
+      "text": " So, let us see."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1305.6,
+      "end": 1307.6,
+      "text": " Chab, urana."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1309.6,
+      "end": 1311.6,
+      "text": " Pichiroko."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1311.6,
+      "end": 1313.6,
+      "text": " Pichiroko."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1313.6,
+      "end": 1315.6,
+      "text": " Pichiroko."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1315.6,
+      "end": 1317.6,
+      "text": " You can do this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1317.6,
+      "end": 1319.6,
+      "text": " You don't need to do anything else."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1319.6,
+      "end": 1321.6,
+      "text": " You can play videos with only FHDML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1321.6,
+      "end": 1323.6,
+      "text": " You can play videos with only FHDML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1323.6,
+      "end": 1325.6,
+      "text": " You can play videos with only FHDML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1325.6,
+      "end": 1327.6,
+      "text": " If you want to style it,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1327.6,
+      "end": 1329.6,
+      "text": " I want to know that there is a border here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1329.6,
+      "end": 1331.6,
+      "text": " You can read it in background."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1331.6,
+      "end": 1333.6,
+      "text": " You have to do it for me."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1333.6,
+      "end": 1335.6,
+      "text": " You have to use CSS."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1335.6,
+      "end": 1339.6,
+      "text": " CSS adds beauty on any website."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1339.6,
+      "end": 1341.6,
+      "text": " Then, Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1341.6,
+      "end": 1343.6,
+      "text": " You can add interaction on any website."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1343.6,
+      "end": 1345.6,
+      "text": " For example, what will happen when I click on the search."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1345.6,
+      "end": 1347.6,
+      "text": " What will happen when I write code with Harry."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1347.6,
+      "end": 1349.6,
+      "text": " I will write code with Harry."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1349.6,
+      "end": 1351.6,
+      "text": " The code with Harry is written here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1351.6,
+      "end": 1353.6,
+      "text": " And, the auto complete."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1353.6,
+      "end": 1355.6,
+      "text": " Why did I come here?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1355.6,
+      "end": 1357.6,
+      "text": " Because, I have been requested on this server."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1357.6,
+      "end": 1359.6,
+      "text": " And, for this query,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1359.6,
+      "end": 1361.6,
+      "text": " the results of auto complete are here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1361.6,
+      "end": 1363.6,
+      "text": " So, all these things are done in Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1363.6,
+      "end": 1365.6,
+      "text": " We call this as client side scripting."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1365.6,
+      "end": 1369.6,
+      "text": " Or, if we want to do scripting here,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1369.6,
+      "end": 1371.6,
+      "text": " we want to do coding."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1371.6,
+      "end": 1373.6,
+      "text": " We can do it on the client side."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1373.6,
+      "end": 1375.6,
+      "text": " This is the brain."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1375.6,
+      "end": 1377.6,
+      "text": " This is the beauty with brain."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1377.6,
+      "end": 1379.6,
+      "text": " I am talking about the website."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1379.6,
+      "end": 1381.6,
+      "text": " With brain."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1381.6,
+      "end": 1383.6,
+      "text": " And, the brain has come from Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1383.6,
+      "end": 1387.6,
+      "text": " Now, Javascript helps you to make the page dynamic."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1387.6,
+      "end": 1391.6,
+      "text": " If you want to change content,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1391.6,
+      "end": 1393.6,
+      "text": " then, all these things are from Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1393.6,
+      "end": 1395.6,
+      "text": " If you are getting all these things,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1395.6,
+      "end": 1397.6,
+      "text": " I will kill all these things."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1397.6,
+      "end": 1399.6,
+      "text": " The old man has not been able to do anything here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1399.6,
+      "end": 1401.6,
+      "text": " My record is working."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1401.6,
+      "end": 1403.6,
+      "text": " Oh my god."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1403.6,
+      "end": 1405.6,
+      "text": " I also eat croquette for Google."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1405.6,
+      "end": 1407.6,
+      "text": " When I was in college,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1407.6,
+      "end": 1409.6,
+      "text": " I went to a village and went to Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1409.6,
+      "end": 1411.6,
+      "text": " I learned this before."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1411.6,
+      "end": 1413.6,
+      "text": " I learned it before."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1413.6,
+      "end": 1415.6,
+      "text": " I don't remember all the things."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1415.6,
+      "end": 1417.6,
+      "text": " But, this is wrong."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1417.6,
+      "end": 1419.6,
+      "text": " Because, you can only do it in Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1419.6,
+      "end": 1423.6,
+      "text": " And, you can only do it in Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1423.6,
+      "end": 1425.6,
+      "text": " And, you can only do it in Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1425.6,
+      "end": 1427.6,
+      "text": " You can only do it in Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1427.6,
+      "end": 1429.6,
+      "text": " You can start web development."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1429.6,
+      "end": 1431.6,
+      "text": " You can make projects."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1431.6,
+      "end": 1433.6,
+      "text": " You can go ahead."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1433.6,
+      "end": 1435.6,
+      "text": " Next, in this course,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1435.6,
+      "end": 1439.6,
+      "text": " I will share with you about chat GPD and web development."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1439.6,
+      "end": 1441.6,
+      "text": " You will be able to do it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1441.6,
+      "end": 1443.6,
+      "text": " So, please don't forget to access the KSS."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1443.6,
+      "end": 1445.6,
+      "text": " I will get this information from you."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1445.6,
+      "end": 1447.6,
+      "text": " I will get this information in the next year."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1447.6,
+      "end": 1449.6,
+      "text": " I will do it in Javascript in Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1449.6,
+      "end": 1451.6,
+      "text": " I will make projects in 4 years."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1451.6,
+      "end": 1453.6,
+      "text": " Do it in Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1453.6,
+      "end": 1455.6,
+      "text": " Do it in Javascript in Javascript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1455.6,
+      "end": 1457.6,
+      "text": " You can make a large website."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1457.6,
+      "end": 1461.6,
+      "text": " You can make a big website like this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1461.6,
+      "end": 1466.6,
+      "text": " And as soon as you make a website, you will experience more HTML and CSS and JavaScript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1466.6,
+      "end": 1469.6,
+      "text": " And you will not even know that you will be able to perfect HTML,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1469.6,
+      "end": 1474.6,
+      "text": " while you are making money and working as a professional web developer."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1474.6,
+      "end": 1479.6,
+      "text": " So, you will be able to learn and learn about your skills."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1479.6,
+      "end": 1483.6,
+      "text": " So, I will not be able to make all HTML's tags on the website."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1483.6,
+      "end": 1487.6,
+      "text": " I will not be able to make all the CSS's properties, but I will not be able to make all the JavaScript's."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1487.6,
+      "end": 1491.6,
+      "text": " I will not be able to learn that much, but I will not be able to learn that much."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1491.6,
+      "end": 1493.6,
+      "text": " We are going to learn what matters."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1493.6,
+      "end": 1495.6,
+      "text": " And I don't want you to learn only from your years of experience."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1495.6,
+      "end": 1499.6,
+      "text": " So, I designed this code to make it easier for you to learn."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1499.6,
+      "end": 1504.6,
+      "text": " And then, you will learn the practice and you will be able to do it in many different ways."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1504.6,
+      "end": 1507.6,
+      "text": " Here, Sigma Web Development Code is also available for learning HTML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1507.6,
+      "end": 1509.6,
+      "text": " Which is good for our audience."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1509.6,
+      "end": 1515.6,
+      "text": " In this course, we will learn HTML, CSS, JavaScript, and I will tell you about the course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1515.6,
+      "end": 1517.6,
+      "text": " Which you will not hear anywhere."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1517.6,
+      "end": 1521.6,
+      "text": " And I will tell you about my career and points and tricks."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1521.6,
+      "end": 1525.6,
+      "text": " I will tell you about my career and I will learn a lot of great tricks."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1525.6,
+      "end": 1529.6,
+      "text": " And I want you to learn from the start and learn all the tricks."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1529.6,
+      "end": 1535.6,
+      "text": " If you have any doubts in the course, then you can use the hashtag down and ask your doubts."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1535.6,
+      "end": 1539.6,
+      "text": " I will try to answer all the doubts."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1539.6,
+      "end": 1543.6,
+      "text": " I will try my best to solve the doubts."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1543.6,
+      "end": 1547.6,
+      "text": " So, if you have any questions, then please write them down."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1547.6,
+      "end": 1553.6,
+      "text": " Please write them down in the hashtag down below."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1553.6,
+      "end": 1557.6,
+      "text": " So that I can do the comments that I will write down."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1557.6,
+      "end": 1561.6,
+      "text": " I will try to answer all the doubts as much as I can."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1561.6,
+      "end": 1567.6,
+      "text": " If you have not yet done this course, then you can do it on my face."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1567.6,
+      "end": 1571.6,
+      "text": " Now, what is this reaction, what is the next GS, what is the Angular?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1571.6,
+      "end": 1577.6,
+      "text": " So, all these things that are used in the framework of the front-end or JavaScript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1577.6,
+      "end": 1579.6,
+      "text": " So, HTML, CSS, and JavaScript are made on the website."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1579.6,
+      "end": 1581.6,
+      "text": " They help us to make this process fast."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1581.6,
+      "end": 1583.6,
+      "text": " How? We will learn in this course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1583.6,
+      "end": 1585.6,
+      "text": " Yes, we will learn in this course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1585.6,
+      "end": 1587.6,
+      "text": " We will learn in this course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1587.6,
+      "end": 1589.6,
+      "text": " I will make a course that you can make in a different way."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1589.6,
+      "end": 1593.6,
+      "text": " I will make a course that you can take from zero to a web development and take from zero to a key."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1593.6,
+      "end": 1596.6,
+      "text": " I will not take the opportunity to make a course of your own because you have taken the ticket."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1596.6,
+      "end": 1598.6,
+      "text": " It is a Sigma web development express."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1598.6,
+      "end": 1601.6,
+      "text": " A great analogy that I want to give to you is to use HTML, CSS and JavaScript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1601.6,
+      "end": 1604.6,
+      "text": " HTML is just like car skeleton."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1604.6,
+      "end": 1608.6,
+      "text": " The CSS and internal engine car is in it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1608.6,
+      "end": 1610.6,
+      "text": " So, it is JavaScript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1610.6,
+      "end": 1612.6,
+      "text": " Look at the example of a human being."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1612.6,
+      "end": 1614.6,
+      "text": " The skeleton is HTML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1614.6,
+      "end": 1616.6,
+      "text": " After that, everything is written in the skin."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1616.6,
+      "end": 1618.6,
+      "text": " So, CSS and brain is written."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1618.6,
+      "end": 1620.6,
+      "text": " You can use the nervous system of the engine car."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1620.6,
+      "end": 1623.6,
+      "text": " Now, I will take the folks to Forbes.com."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1623.6,
+      "end": 1628.6,
+      "text": " If you go to Forbes.com, you will see that the website is open."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1628.6,
+      "end": 1633.6,
+      "text": " And Forbes.com is the website that uses HTML, CSS and JavaScript."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1633.6,
+      "end": 1635.6,
+      "text": " It is just like another website."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1635.6,
+      "end": 1637.6,
+      "text": " Now, if I click on right click on inspect."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1637.6,
+      "end": 1639.6,
+      "text": " Here, the inspect element is open."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1639.6,
+      "end": 1643.6,
+      "text": " Now, look here, you have used the script in the head."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1643.6,
+      "end": 1647.6,
+      "text": " And here, to add CSS, they used the link."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1647.6,
+      "end": 1651.6,
+      "text": " So, what I will do here is to remove the CSS from here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1651.6,
+      "end": 1653.6,
+      "text": " So, I will do the CSS simply."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1653.6,
+      "end": 1658.6,
+      "text": " All the style tags I will clear them and use it for delayed use."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1658.6,
+      "end": 1661.6,
+      "text": " So, as soon as I remove all the style tags and use it,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1661.6,
+      "end": 1663.6,
+      "text": " I will remove all the link tags."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1663.6,
+      "end": 1666.6,
+      "text": " So, as soon as I have removed all the styles,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1666.6,
+      "end": 1668.6,
+      "text": " look at the condition of this page."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1668.6,
+      "end": 1670.6,
+      "text": " This page is showing in the way."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1670.6,
+      "end": 1671.6,
+      "text": " It is just a raw HTML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1671.6,
+      "end": 1673.6,
+      "text": " What is the size of the images?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1673.6,
+      "end": 1674.6,
+      "text": " How the images should be?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1674.6,
+      "end": 1675.6,
+      "text": " All these are forgotten."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1675.6,
+      "end": 1677.6,
+      "text": " And just a raw HTML is written here."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1677.6,
+      "end": 1678.6,
+      "text": " It is not even styled."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1678.6,
+      "end": 1680.6,
+      "text": " So, Forbes.com's condition is something like this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1680.6,
+      "end": 1681.6,
+      "text": " Without CSS."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1681.6,
+      "end": 1684.6,
+      "text": " In addition, it is showing only raw buttons."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1684.6,
+      "end": 1686.6,
+      "text": " It is showing raw text."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1686.6,
+      "end": 1688.6,
+      "text": " It is showing raw links."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1688.6,
+      "end": 1690.6,
+      "text": " And similarly, you can see in the script,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1690.6,
+      "end": 1692.6,
+      "text": " I will remove the script tag."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1692.6,
+      "end": 1694.6,
+      "text": " Without JavaScript, how will it be shown?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1694.6,
+      "end": 1697.6,
+      "text": " Now, if I delete this page's HTML tag."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1697.6,
+      "end": 1699.6,
+      "text": " I have deleted it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1699.6,
+      "end": 1700.6,
+      "text": " I have deleted it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1700.6,
+      "end": 1701.6,
+      "text": " I have deleted it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1701.6,
+      "end": 1702.6,
+      "text": " So, it is a blank page."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1702.6,
+      "end": 1704.6,
+      "text": " It is not even a HTML tag."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1704.6,
+      "end": 1705.6,
+      "text": " So, this is HTML."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1705.6,
+      "end": 1707.6,
+      "text": " So, JavaScript is making a web page."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1707.6,
+      "end": 1709.6,
+      "text": " I will tell you what I want to know."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1709.6,
+      "end": 1711.6,
+      "text": " This course was initially made to be paid."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1711.6,
+      "end": 1714.6,
+      "text": " But I have converted it into free course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1714.6,
+      "end": 1716.6,
+      "text": " And I thought I will put it on YouTube."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1716.6,
+      "end": 1718.6,
+      "text": " So, I want you all to be serious."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1718.6,
+      "end": 1720.6,
+      "text": " I have also re-changed the course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1720.6,
+      "end": 1721.6,
+      "text": " To launch the paid course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1721.6,
+      "end": 1722.6,
+      "text": " There are a lot of companies."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1722.6,
+      "end": 1725.6,
+      "text": " But I should have left the course free."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1725.6,
+      "end": 1727.6,
+      "text": " Because when I learn web development,"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1727.6,
+      "end": 1729.6,
+      "text": " I can understand that when you have a course"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1729.6,
+      "end": 1730.6,
+      "text": " to learn it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1730.6,
+      "end": 1733.6,
+      "text": " And you don't have an affordability to do a paid course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1733.6,
+      "end": 1734.6,
+      "text": " So, I can understand."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1734.6,
+      "end": 1737.6,
+      "text": " And I decided that I should launch the sigma web development course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1737.6,
+      "end": 1739.6,
+      "text": " I have absolutely free of course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1739.6,
+      "end": 1740.6,
+      "text": " This course is free."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1740.6,
+      "end": 1741.6,
+      "text": " But it is free."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1741.6,
+      "end": 1744.6,
+      "text": " As you will earn money in the time of coming."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1744.6,
+      "end": 1747.6,
+      "text": " You all will be able to earn money in every part of the tea."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1747.6,
+      "end": 1749.6,
+      "text": " This is our agreement in this video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1749.6,
+      "end": 1751.6,
+      "text": " So, when you earn money in the time of coming."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1751.6,
+      "end": 1752.6,
+      "text": " And you will earn money in the time of coming."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1752.6,
+      "end": 1755.6,
+      "text": " And after this course, you will earn money in every part of the tea."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1755.6,
+      "end": 1757.6,
+      "text": " But you will be able to do it."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1757.6,
+      "end": 1759.6,
+      "text": " When you are good at earning money."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1759.6,
+      "end": 1762.6,
+      "text": " So, I will tell you in the next video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1762.6,
+      "end": 1765.6,
+      "text": " How you can earn money in this course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1765.6,
+      "end": 1767.6,
+      "text": " And I will put it on this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1767.6,
+      "end": 1768.6,
+      "text": " And this is also important."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1768.6,
+      "end": 1769.6,
+      "text": " Come on, guys."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1769.6,
+      "end": 1770.6,
+      "text": " How to earn money?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1770.6,
+      "end": 1772.6,
+      "text": " That's also important personally."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1772.6,
+      "end": 1773.6,
+      "text": " I will relanize this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1773.6,
+      "end": 1775.6,
+      "text": " How to get clients."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1775.6,
+      "end": 1777.6,
+      "text": " I will tell you all about this course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1777.6,
+      "end": 1779.6,
+      "text": " I want to tell you some action items."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1779.6,
+      "end": 1782.6,
+      "text": " I will give you the description of this course."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1782.6,
+      "end": 1785.6,
+      "text": " I will give you all the books."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1785.6,
+      "end": 1788.6,
+      "text": " You can click the start button and click the playlist."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1788.6,
+      "end": 1790.6,
+      "text": " And click the start button and click the playlist."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1790.6,
+      "end": 1792.6,
+      "text": " And save the button."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1792.6,
+      "end": 1794.6,
+      "text": " Now, the course paid is also paid."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1794.6,
+      "end": 1795.6,
+      "text": " Now, the course paid is also paid."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1795.6,
+      "end": 1797.6,
+      "text": " Thank you so much for all the support."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1797.6,
+      "end": 1800.6,
+      "text": " All the support you give me."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1800.6,
+      "end": 1802.6,
+      "text": " This course is going to be free."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1802.6,
+      "end": 1805.6,
+      "text": " Now, technically, we should not come to any issues."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1805.6,
+      "end": 1808.6,
+      "text": " I am putting all these videos in 1080p."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1808.6,
+      "end": 1810.6,
+      "text": " I am putting them in resolution."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1810.6,
+      "end": 1812.6,
+      "text": " So, you should be very clear about this."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1812.6,
+      "end": 1816.6,
+      "text": " But, they say that the SD model is video 240p, 144p."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1816.6,
+      "end": 1818.6,
+      "text": " You guys, let's see the details of the mobile."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1818.6,
+      "end": 1820.6,
+      "text": " You guys, let's finish the GeoGind and D&DGP."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1820.6,
+      "end": 1822.6,
+      "text": " You guys, let's see the details of the evening."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1822.6,
+      "end": 1824.6,
+      "text": " And I am telling you that this video is not going to be recorded."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1824.6,
+      "end": 1826.6,
+      "text": " Someone called Nehgar Palik."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1826.6,
+      "end": 1829.6,
+      "text": " So, I hope that you all have understood this video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1829.6,
+      "end": 1830.6,
+      "text": " What is the response?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1830.6,
+      "end": 1832.6,
+      "text": " How do you work all these websites?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1832.6,
+      "end": 1836.6,
+      "text": " I have got a basic idea that how client server interaction is going?"
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1836.6,
+      "end": 1840.6,
+      "text": " In the coming videos, we will see how the websites are going to be made."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1840.6,
+      "end": 1842.6,
+      "text": " We will make our first website in the next video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1842.6,
+      "end": 1845.6,
+      "text": " So, we will make our first website in the next video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1845.6,
+      "end": 1848.6,
+      "text": " So, we will make our first website in the next video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1848.6,
+      "end": 1849.6,
+      "text": " And you can get it from you."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1849.6,
+      "end": 1851.6,
+      "text": " It will be the first website."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1851.6,
+      "end": 1852.6,
+      "text": " So, please access the playlist."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1852.6,
+      "end": 1854.6,
+      "text": " Thank you so much guys for watching this video."
+    },
+    {
+      "number": "1",
+      "title": "Installing VS Code & How Websites Work",
+      "start": 1854.6,
+      "end": 1857.6,
+      "text": " And I will see you next time."
+    }
+  ],
+  "text": " Today we will start the SIGMA web development course with this video We will start with this video with this video with zero and we will start a profitable web developer This course is a modern because web development has changed over time There are many new things There are many things in JavaScript which are very easy to work with There are many technologies which will make you work very easy This course will be for those people who don't know anything You know zero once about web development We will start with zero but we will continue to raise the bar What we will learn is that I will tell you in a few days web development is a very profitable thing I have made a lot of money through web development And my goal is that you can learn a lot of web development Like course, you will learn notes, cheats, cheats, references This course will be a little different because I will learn all the technologies that I have experienced in this course And I will make a complete course with all the web development technologies It will be a course content, complete web development, front and back and database which you should learn from I will tell you in a few days what will be the course content But you will be able to keep trust in you I will make a full stack developer Many projects will be made in the course of the course and in the end some good projects will be made so that you can learn a lot of web development I have learned the best way to learn a project based learning So I will make a lot of projects for you and if you agree, then write in the comment section because when you comment, it gets spied on my face So comment, I want to tell you that after finishing this course you will be able to make an end to the start of the course And in this course, I will also make a lot of websites that will be very much more confident So let's start with the first video of your own SIGMA web development course Let's roll the intro So guys, I have already uploaded my video in the end And as I am doing this, you guys follow me I have downloaded Google Chrome browser You also download Google Chrome browser I am not doing this, but you guys are doing exactly the same as the beginner I am doing here So here we will follow a gum and as I am doing it and with that, you will be able to follow exactly the same videos I will go to Google soon and I will write in the comments section and I will also go to Google and Google and I will also go to Google and Google and I will also go to Google and Google and I will write Download VS Code What is this VS Code?ز1S ratchet as what is a sourcewatch editor And if you play Windows and what is a Mac OS you can download VS Code for secure operating system yes, and really to be exact You can see, this is the first time in the 봐 I have already transferred this Windows Sisi Where are we going? This setup is already outside Than go and take down both computer settings here Then click on Install Now install the game Before putting it apart 다시 we will switch case Under here we will communicate in FAST Nitrate Then I will switch on now Okay Next, we will do the next one. Check both the icons here. Check both the icons. Check the many more. If you want to cut the desktop, then you can cut it in a desktop. You can do the next one. If you want to install it, then it will be too fast. But if you want to install it, then it will be too slow. I will recommend you to subscribe to my channel. Because I want to follow the videos. If you want to follow this video, then you should follow this video. We have downloaded the VSC. I have opened the VSC. Don't be scared. If you are already coming, we are taking beginner and beginner. But we will raise the bar like anything in the upcoming video. So stay tuned. I will request you to tell me in the comment section whether you are a beginner or advanced. Or you are an intermediate user. Tell me in the comment section where you are going to be. Beginner, advanced, intermediate. Now, let us know in the comments. What is the VSC code here? I have downloaded the Q and D. If you don't know the beginner, then you can edit the code. You can also edit the code in the node pad. So, yes, you can also edit the code in the node pad. Yes, I am not doing it in the locality. I will set it here. Let me show you what is in it. It is made a little different from the node pad. Now, let us set it quickly. I will not use the color theme. In fact, I will do dark modern theme. I have done this section. Next section, next section. You can also turn this welcome to the node pad. But, I am telling you some tips. This is the VSC code. It is already started. You can see the screen of this VSC code. You can make new files or folders. But, I will recommend you to turn it on. Yes, you can turn it on. I am going to make a new folder. I am going to name it. You guessed it right. I will do everything in this course. I will do everything. I mean, I will do everything from the course. I will do nothing more. If you click on the right click on the window. You can see that the option is called Open with Code. This option is called Open with Code. You can select this particular folder in VSC code. Now, what you will do here? You will select this file. You can click on this file. And, this folder is open. I mean, you can click on the plus button. I will make a new file. I have written here index.html. Now, I will write it down. I am going to write it down. And, what I will do here? I will write here, I am your first HTML file. I have written here. You can see the window. This window means that you don't save this file. Save it if you want to save it. I will recommend you to go to the file and not use auto save option. As you type, you won't see the window. Your file will be instantly saved. And, I will also recommend this. We will not use control S. If you want to save it from control S, you can disable this option. I will do one more thing. You click on the settings. And, search for mouse. Now, you can see the editor mouse wheels. Check it. What will I tell you to check it? Just check it and close the settings. Now, you have to be sure, why is the VS code? Why is this? What is the news? But, you don't have to see it. Now, you can just scroll from this way. So, what happens? Your font size changes. Now, I will show you a magic. A magic is very simple logic. You can see the file is in the folder of the web development course. This file is in index.html. Which is very natural. Because, I have opened this folder in VS code. I have opened this folder in VS code. This file is also in the file. I will make another file. I know that this is the file. Let me make this file. This is this. So, what will happen? You can see the file is in the file. So, this folder. And, these VS codes are going in sync. Open this file from here and open the node pad. And, I will show you this node pad. This file is open. So, I can do that too. That too is my idea. But, I will not use the node pad. Because, in VS code, there are some such things that do not give me the node pad. And, I want that I want that features to be found. I don't want to overrun you guys. But, I will show you that, in VS code, what is the node pad that you don't get? If I write you, I will write HTML. I will enter this. This is automatically opened closing tag. If I write here, I will get the explanation. So, I will click on the template of a boiler. I will click on this. So, this is the HTML basic code. And, I will do it again. You guys can do it. But, I want to tell you that, this is the way we get the VS code. We have used the node pad. And, this is the feeling. This is the feeling. This is the feeling of the developer. This is the feeling of the hacker. This is the feeling too. But, it will come with the convenience to coding. Now, I want to comment on Mac and Linux users, exactly similar to you guys. I am using Windows. I have Windows Laptop. I cannot use it on three laptops. Linux Mac and Windows 3 can be used on one. So, you will be able to use it on the same thing. In fact, I want to say that it is similar. It is exactly the same. It is very similar. So, you guys will follow along. You will be able to do it very easily. Don't worry. I will tell you about some extensions. You will enjoy it a little while. It will also be used on extensions. It will also be fun. What is the thing you have commented on? I will say it in a short while. And, this is criminally underrated. You will be able to enjoy the content of this method. I will tell you first. You will likely fail to write a comment. We have a lot of options on VS code. It is not necessary to tell all these options. As we will be able to do it in the course. The feature in which we will be able to use. In the course, we will be able to use all these options. You will be able to use them. I will use it now I will toggle screen cast mode I will not do it I will click it I will type something I will click the caps lock I will know what button is the key I will not recommend this I will show you screen cast mode I will change the settings I will want to change the movie There is aしました click the screen cast mode I will show the utility Sset option on screen I will enter up Set host check to see what is the option On simple screen settings I will do this text file and I will do the settings tab. For the tabs, you can see the tabs in Chrome. I hope you have understood what is there. I will tell you about the list of the tabs. I will tell you exactly what is there. You can also do the same thing in the VSCode. If you are doing the VSCode as I am recording the video, I will do the control plus and the number of tabs. I am doing zoom in. I am doing zoom because I am recording videos. I want you to see the video from the side. But when I am doing my coding, I do not zoom in. You have to keep your mind in mind. This is related to VSCode. I want to tell you how do you work on websites. Basically, you work on 3 types of people. Imagine 3 people. 1 is client, 1 is server. Who is client? Who is server? Who is browser? Who is the person who is called Babu? Who is browser? Who is client? Who is client? Who is client? You are the one who uses the browser. Who is this? Hello, Chrome. I will tell you the same thing. I will write code with Harry. I will tell you the same thing.rite verified I will write implants Youtube.com email I want to see, but that is a log.oms Here I will enter the YouTube.com I will help you with the server Who is managing the server? You are doing the server management You are doing the server management And the code is written inside the server Which sends me the code When I write the YouTube code, I will write this code How to convert this code into a browser? I have to show it in a way It is a browser So, the client is saying something like this I will give you the word It is called browser You should give the word to the user I will ask you to send it to the user Then it is called browser I will give the server to the request I will give the word to the user I will give the server here Or not to say Or to say that the server is not there Whatever is the response The response should be 200 200 The response The browser is coming back to the client And it is the same I hope you are clear So, the client is coming back to the server This is the way it goes I will tell you a little more about it When you write google.com There is no website So, the client says, Give me google.com It is called browser You should give Google.com And you will give Google .com You will give Google.com Now, Google.com The server is all images Videos All the things are sold These icons are sold This icon's URL is also written in this code And it is also the browser It is also the work of the user So, the server is sold Is a bundle And pass this bundle To show it like this It is a browser work Now, the user will do the interaction With the browser, the user will get the request If I will do it rightly And then I will go to the network And here I will write, I will write, So, all the requests have sent images And also all the requests have sent So, you will interact with them And you will have to send the request So, you will have to send the browser And you will have to send it to a restaurant You have ordered the request You have ordered the order You have taken a waiter You have sent it in order You can understand the server And finally, the order has given So, what did the waiter do? The waiter is doing the work of the browser The waiter has given you the order It can be that the order is not available in the kitchen It is very less than that You are ordering something And you can't get it But sometimes it happens Sometimes it happens here Sometimes it happens You get the error 4.04 error Or 5.100 error The server is not working So, whenever you get the error You will be told But ideally, 200 Or, okay response And you get the same error So, you can understand the restaurant When you write google.com slash mail If you write google.com slash mail And if you write code with any Com slash contact Then you will be able to see the error Or the phone is not available Or the server is not available So, if you send the server And then the client because you are smart This case says So, you will carry this So, what is the backend of the backend? The backend is that how the server requests are processed? If you have a blog, there are a lot of data inside the blog. So, what will you do? You will store all the webpages here, or you will generate it dynamically. You will generate it dynamically. I will take Google's example. If I search for a header, you can see here that the header of Google is this link. This format doesn't change at all. If I click here, I have written Shubham. So, I will write Shubham. When I wrote a very similar content on the server, what is Google's server? The backend process is processed in this way that the HTML corresponding query can be sent. When I write Shubham, I write this. So, this is the process of generating this thing. The backend is being processed through this system. Now, this backend can be joined. This backend can be flashed. This backend can be nodeJS. This backend can be PHP. This backend can be Ruby on Rails. And the database inside the backend is used to be used. The backend code doesn't show the client. This is the front-end code that sends the server. How did the code become? We don't know. If you are confused, you can also confuse. You will understand all these things. We will come to the backend. Now, we understand how the front-end works. The front-end is made from 3 languages. HTML, CSS and JavaScript. These are 3 languages. If you are making a website, every website has HTML, CSS and JavaScript. If you are using only HTML, it becomes a very basic, skeleton website. Now, CSS, when you use it, you can style it. If you are using it on a button, you can see the changes in CSS. Along with that, this button is red. This button is made from curvy. This is from CSS. You can see edges. This is from CSS. CSS is working. We are using a style. What color of this button? What will happen? CSS is working. It is a beauty. HTML is made. HTML is made from a body. Some people understand that this is a standard. If you are using any website, you will be able to make it on HTML. So that you can parse it. It is a standard for parsing HTML. And HTML is a skeleton. This is a standard. This is a standard for HTML. It is a standard. So that everyone is making same pages. And if they are making some browser, you have to parse the same language. If you learn HTML and HTML correctly, then you are good to go for web development. Now, HTML becomes something directly. Like I am using HTML code. So I am using HTML code from this way. I am using the image of the excel mission mark mark. You can use it as it is. I am using HTML code from this way. I am using HTML. And I can open this HTML file directly. And I will open this HTML file directly. You can see it will open from this way. I can open it directly. I have double-clicked it. And it is open. You can see it is made from this way. But, this is not styled. This HTML file is very basic. Now, HTML can run directly videos from this. I will show you the videos you can run. I will show you the HTML file. I will show you the videos in real time. So, in this table, there is a video tag. If the video will enter, then the video will play in the SRC. Like I will add video 1.10 before. You can see the video is automatically shown. I will use this video 1.10 before. This is the file. You can see that I will reload it. I can play it automatically here. I will have to click on the control button. And I will refresh it. I will play it. I will play it. This is the magic. To avoid this, people need a lot of help. If you want to cache it, 1.303. And, final. Now, if I add video 2.mp4 here. I added video 1. I have 2 more videos. I have some more videos. If I add it here. Then, I will refer them. I will show you 2 videos. I will show you 2 videos. What you have done is, I have put the bench sticks. And, you can see the people who have done it. What do you have done? I will do the video 3. I will do the video 3. I will download the third video. I will do the video 3.mp4. And, you can play it. I will play it. I have played the video 3.mp4. I have played it. I will close it and play it. I can play the video 4. And, I have 4 DJs. I have DJs. So, let us see. Chab, urana. Pichiroko. Pichiroko. Pichiroko. You can do this. You don't need to do anything else. You can play videos with only FHDML. You can play videos with only FHDML. You can play videos with only FHDML. If you want to style it, I want to know that there is a border here. You can read it in background. You have to do it for me. You have to use CSS. CSS adds beauty on any website. Then, Javascript. You can add interaction on any website. For example, what will happen when I click on the search. What will happen when I write code with Harry. I will write code with Harry. The code with Harry is written here. And, the auto complete. Why did I come here? Because, I have been requested on this server. And, for this query, the results of auto complete are here. So, all these things are done in Javascript. We call this as client side scripting. Or, if we want to do scripting here, we want to do coding. We can do it on the client side. This is the brain. This is the beauty with brain. I am talking about the website. With brain. And, the brain has come from Javascript. Now, Javascript helps you to make the page dynamic. If you want to change content, then, all these things are from Javascript. If you are getting all these things, I will kill all these things. The old man has not been able to do anything here. My record is working. Oh my god. I also eat croquette for Google. When I was in college, I went to a village and went to Javascript. I learned this before. I learned it before. I don't remember all the things. But, this is wrong. Because, you can only do it in Javascript. And, you can only do it in Javascript. And, you can only do it in Javascript. You can only do it in Javascript. You can start web development. You can make projects. You can go ahead. Next, in this course, I will share with you about chat GPD and web development. You will be able to do it. So, please don't forget to access the KSS. I will get this information from you. I will get this information in the next year. I will do it in Javascript in Javascript. I will make projects in 4 years. Do it in Javascript. Do it in Javascript in Javascript. You can make a large website. You can make a big website like this. And as soon as you make a website, you will experience more HTML and CSS and JavaScript. And you will not even know that you will be able to perfect HTML, while you are making money and working as a professional web developer. So, you will be able to learn and learn about your skills. So, I will not be able to make all HTML's tags on the website. I will not be able to make all the CSS's properties, but I will not be able to make all the JavaScript's. I will not be able to learn that much, but I will not be able to learn that much. We are going to learn what matters. And I don't want you to learn only from your years of experience. So, I designed this code to make it easier for you to learn. And then, you will learn the practice and you will be able to do it in many different ways. Here, Sigma Web Development Code is also available for learning HTML. Which is good for our audience. In this course, we will learn HTML, CSS, JavaScript, and I will tell you about the course. Which you will not hear anywhere. And I will tell you about my career and points and tricks. I will tell you about my career and I will learn a lot of great tricks. And I want you to learn from the start and learn all the tricks. If you have any doubts in the course, then you can use the hashtag down and ask your doubts. I will try to answer all the doubts. I will try my best to solve the doubts. So, if you have any questions, then please write them down. Please write them down in the hashtag down below. So that I can do the comments that I will write down. I will try to answer all the doubts as much as I can. If you have not yet done this course, then you can do it on my face. Now, what is this reaction, what is the next GS, what is the Angular? So, all these things that are used in the framework of the front-end or JavaScript. So, HTML, CSS, and JavaScript are made on the website. They help us to make this process fast. How? We will learn in this course. Yes, we will learn in this course. We will learn in this course. I will make a course that you can make in a different way. I will make a course that you can take from zero to a web development and take from zero to a key. I will not take the opportunity to make a course of your own because you have taken the ticket. It is a Sigma web development express. A great analogy that I want to give to you is to use HTML, CSS and JavaScript. HTML is just like car skeleton. The CSS and internal engine car is in it. So, it is JavaScript. Look at the example of a human being. The skeleton is HTML. After that, everything is written in the skin. So, CSS and brain is written. You can use the nervous system of the engine car. Now, I will take the folks to Forbes.com. If you go to Forbes.com, you will see that the website is open. And Forbes.com is the website that uses HTML, CSS and JavaScript. It is just like another website. Now, if I click on right click on inspect. Here, the inspect element is open. Now, look here, you have used the script in the head. And here, to add CSS, they used the link. So, what I will do here is to remove the CSS from here. So, I will do the CSS simply. All the style tags I will clear them and use it for delayed use. So, as soon as I remove all the style tags and use it, I will remove all the link tags. So, as soon as I have removed all the styles, look at the condition of this page. This page is showing in the way. It is just a raw HTML. What is the size of the images? How the images should be? All these are forgotten. And just a raw HTML is written here. It is not even styled. So, Forbes.com's condition is something like this. Without CSS. In addition, it is showing only raw buttons. It is showing raw text. It is showing raw links. And similarly, you can see in the script, I will remove the script tag. Without JavaScript, how will it be shown? Now, if I delete this page's HTML tag. I have deleted it. I have deleted it. I have deleted it. So, it is a blank page. It is not even a HTML tag. So, this is HTML. So, JavaScript is making a web page. I will tell you what I want to know. This course was initially made to be paid. But I have converted it into free course. And I thought I will put it on YouTube. So, I want you all to be serious. I have also re-changed the course. To launch the paid course. There are a lot of companies. But I should have left the course free. Because when I learn web development, I can understand that when you have a course to learn it. And you don't have an affordability to do a paid course. So, I can understand. And I decided that I should launch the sigma web development course. I have absolutely free of course. This course is free. But it is free. As you will earn money in the time of coming. You all will be able to earn money in every part of the tea. This is our agreement in this video. So, when you earn money in the time of coming. And you will earn money in the time of coming. And after this course, you will earn money in every part of the tea. But you will be able to do it. When you are good at earning money. So, I will tell you in the next video. How you can earn money in this course. And I will put it on this. And this is also important. Come on, guys. How to earn money? That's also important personally. I will relanize this. How to get clients. I will tell you all about this course. I want to tell you some action items. I will give you the description of this course. I will give you all the books. You can click the start button and click the playlist. And click the start button and click the playlist. And save the button. Now, the course paid is also paid. Now, the course paid is also paid. Thank you so much for all the support. All the support you give me. This course is going to be free. Now, technically, we should not come to any issues. I am putting all these videos in 1080p. I am putting them in resolution. So, you should be very clear about this. But, they say that the SD model is video 240p, 144p. You guys, let's see the details of the mobile. You guys, let's finish the GeoGind and D&DGP. You guys, let's see the details of the evening. And I am telling you that this video is not going to be recorded. Someone called Nehgar Palik. So, I hope that you all have understood this video. What is the response? How do you work all these websites? I have got a basic idea that how client server interaction is going? In the coming videos, we will see how the websites are going to be made. We will make our first website in the next video. So, we will make our first website in the next video. So, we will make our first website in the next video. And you can get it from you. It will be the first website. So, please access the playlist. Thank you so much guys for watching this video. And I will see you next time."
+}
